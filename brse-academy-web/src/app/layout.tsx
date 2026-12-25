@@ -7,6 +7,7 @@ import "../academy/reading/reading.css";
 import "../academy/listening/listening.css";
 import "../n3/n3.css";
 import "../admin/admin.css";
+import "../jpd316/jpd316.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
 const geistSans = Geist({

@@ -50,6 +50,7 @@ export const topics = {
   quiz: "Luyện Quiz",
   roadmap: "Lộ trình N5–N1",
   n3: "Ôn & 20 Đề N3",
+  jpd316: "Học JPD316",
   test: "Thi thử N5–N1",
   it: "Từ vựng IT",
   project: "Giao tiếp dự án",
@@ -95,7 +96,7 @@ export const groups = [
   {
     title: "JLPT",
     icon: GraduationCap,
-    items: ["n3", "roadmap", "test"],
+    items: ["jpd316", "n3", "roadmap", "test"],
   },
   {
     title: "BrSE",
@@ -144,6 +145,7 @@ export const itemIcons: Record<string, LucideIcon> = {
   notes: BookmarkCheck,
   widget: CalendarDays,
   n3: Sparkles,
+  jpd316: BookOpenCheck,
   roadmap: Route,
   test: GraduationCap,
   "/specs": FileText,

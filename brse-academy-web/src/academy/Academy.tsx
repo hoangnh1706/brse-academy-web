@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import Listening from "./listening/Listening";
 import Reading from "./reading/Reading";
 import { N3Hub } from "@/n3/N3Hub";
+import { Jpd316Studio } from "@/jpd316/Jpd316Studio";
 import Link from "next/link";
 import { useClock } from "./state";
 import {
@@ -16,6 +17,7 @@ import {
   Headphones,
   Mic,
   BookOpen,
+  BookOpenCheck,
   BriefcaseBusiness,
   GraduationCap,
   Brain,
@@ -63,6 +65,12 @@ function Daily() {
   );
 }
 const shortcuts = [
+  {
+    to: "jpd316",
+    icon: BookOpenCheck,
+    label: "Học JPD316",
+    desc: "Bài 1–5 · Kanji, Ngữ pháp & Thi FE",
+  },
   {
     to: "kanji",
     icon: Languages,
@@ -364,6 +372,8 @@ function Module({ topic: t }: { topic: Topic }) {
       return <Roadmap />;
     case "n3":
       return <N3Hub />;
+    case "jpd316":
+      return <Jpd316Studio />;
     case "widget":
       return <Widget />;
     case "assistant":
@@ -389,7 +399,7 @@ export function Academy({ topic }: { topic: Topic | "dashboard" }) {
           <Dashboard />
         ) : (
           <>
-            {topic !== "listen" && topic !== "read" && (
+            {topic !== "listen" && topic !== "read" && topic !== "jpd316" && (
               <div className="title-line">
                 <h1>{tr(topics[topic])}</h1>
               </div>
