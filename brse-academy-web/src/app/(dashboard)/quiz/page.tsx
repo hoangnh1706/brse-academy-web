@@ -5,6 +5,7 @@ import { quizService, HarnessQuiz } from "@/services/quizService";
 import { Button } from "@/components/ui/Button";
 import { CheckCircle2, XCircle, Brain, PartyPopper } from "lucide-react";
 import Link from "next/link";
+import { StudyModeTabs, QUIZ_TABS } from "@/components/shared/StudyModeTabs";
 
 export default function QuizPage() {
   const tr = useTranslation();
@@ -93,24 +94,27 @@ export default function QuizPage() {
     );
   if (quizzes.length === 0) {
     return (
-      <div className="flex flex-col items-center justify-center min-h-[60vh] text-center max-w-md mx-auto">
-        <div className="h-20 w-20 bg-emerald-500/10 text-emerald-500 rounded-full flex items-center justify-center mb-6">
-          <CheckCircle2 className="h-10 w-10" />
+      <>
+        <StudyModeTabs items={QUIZ_TABS} />
+        <div className="flex flex-col items-center justify-center min-h-[55vh] text-center max-w-md mx-auto">
+          <div className="h-20 w-20 bg-emerald-500/10 text-emerald-500 rounded-full flex items-center justify-center mb-6">
+            <CheckCircle2 className="h-10 w-10" />
+          </div>
+          <h2 className="text-3xl font-bold mb-3">
+            {tr("Bạn đã hoàn thành mục tiêu!")}
+          </h2>
+          <p className="text-foreground/60 mb-8">
+            {tr(
+              "Không có từ vựng nào cần ôn tập hôm nay. Hãy học thêm từ mới hoặc quay lại vào ngày mai nhé.",
+            )}
+          </p>
+          <Link href="/vocab">
+            <Button variant="primary" className="rounded-full px-8">
+              {tr("Học thêm từ mới")}
+            </Button>
+          </Link>
         </div>
-        <h2 className="text-3xl font-bold mb-3">
-          {tr("Bạn đã hoàn thành mục tiêu!")}
-        </h2>
-        <p className="text-foreground/60 mb-8">
-          {tr(
-            "Không có từ vựng nào cần ôn tập hôm nay. Hãy học thêm từ mới hoặc quay lại vào ngày mai nhé.",
-          )}
-        </p>
-        <Link href="/vocab">
-          <Button variant="primary" className="rounded-full px-8">
-            {tr("Học thêm từ mới")}
-          </Button>
-        </Link>
-      </div>
+      </>
     );
   }
 
@@ -173,7 +177,8 @@ export default function QuizPage() {
   const currentQuiz = quizzes[currentIndex];
 
   return (
-    <div className="max-w-3xl mx-auto py-10">
+    <div className="max-w-3xl mx-auto py-6">
+      <StudyModeTabs items={QUIZ_TABS} />
       {/* Progress Bar */}
       <div className="flex items-center justify-between mb-8">
         <div className="flex items-center gap-2 text-foreground/60 font-bold">

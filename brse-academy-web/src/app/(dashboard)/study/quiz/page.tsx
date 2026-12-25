@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { quizService, QuickQuiz } from "@/services/quizService";
 import { gamificationService } from "@/services/gamificationService";
 import { Trophy, CheckCircle, XCircle } from "lucide-react";
+import { StudyModeTabs, QUIZ_TABS } from "@/components/shared/StudyModeTabs";
 
 export default function QuizRoom() {
   const tr = useTranslation();
@@ -73,16 +74,19 @@ export default function QuizRoom() {
 
   if (quizzes.length === 0) {
     return (
-      <div className="flex justify-center items-center min-h-[calc(100vh-100px)]">
-        <h2 className="text-xl">
-          {failed
-            ? tr("Không tải được bài tập.")
-            : tr("Chưa có câu hỏi trắc nghiệm nào trong hệ thống!")}{" "}
-          <button className="text-primary" onClick={() => location.reload()}>
-            {tr("Thử lại")}
-          </button>
-        </h2>
-      </div>
+      <>
+        <StudyModeTabs items={QUIZ_TABS} />
+        <div className="flex justify-center items-center min-h-[calc(100vh-180px)]">
+          <h2 className="text-xl">
+            {failed
+              ? tr("Không tải được bài tập.")
+              : tr("Chưa có câu hỏi trắc nghiệm nào trong hệ thống!")}{" "}
+            <button className="text-primary" onClick={() => location.reload()}>
+              {tr("Thử lại")}
+            </button>
+          </h2>
+        </div>
+      </>
     );
   }
 
@@ -116,7 +120,8 @@ export default function QuizRoom() {
   }
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-[calc(100vh-100px)] py-10 overflow-hidden">
+    <div className="flex flex-col items-center justify-center min-h-[calc(100vh-140px)] py-6 overflow-hidden">
+      <StudyModeTabs items={QUIZ_TABS} />
       <div className="w-full max-w-lg mb-8 flex justify-between items-center bg-card p-4 rounded-2xl border-2 border-border">
         <span className="font-bold text-foreground/70">
           {tr("Câu")} {currentIndex + 1} / {quizzes.length}

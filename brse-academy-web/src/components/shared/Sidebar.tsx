@@ -115,7 +115,7 @@ export function Sidebar({
   return (
     <aside
       ref={railRef}
-      className="station-rail hidden lg:flex fixed inset-y-0 left-0 w-[92px] z-40"
+      className="station-rail hidden lg:flex fixed inset-y-0 left-0 w-[96px] z-40"
     >
       <div className="station-rail-brand">
         <Brand />

@@ -7,7 +7,6 @@ import {
   GraduationCap,
   BriefcaseBusiness,
   Trophy,
-  Settings,
   MessagesSquare,
   Languages,
   BookText,
@@ -46,12 +45,12 @@ export const topics = {
   shadow: "Shadowing",
   read: "Đọc hiểu",
   talk: "Hội thoại tình huống",
-  cards: "Thẻ cá nhân",
-  notes: "Sổ tay",
-  quiz: "Quiz theo cấp",
-  roadmap: "Lộ trình JLPT",
-  n3: "Ôn trúng tủ N3",
-  test: "Luyện thi JLPT",
+  cards: "Flashcards",
+  notes: "Sổ tay & Nhật ký",
+  quiz: "Luyện Quiz",
+  roadmap: "Lộ trình N5–N1",
+  n3: "Ôn & 20 Đề N3",
+  test: "Thi thử N5–N1",
   it: "Từ vựng IT",
   project: "Giao tiếp dự án",
   business: "Ngữ pháp BJT",
@@ -91,15 +90,7 @@ export const groups = [
   {
     title: "Ôn tập",
     icon: Layers,
-    items: [
-      "cards",
-      "/study/flashcards",
-      "/study/quiz",
-      "quiz",
-      "/quiz",
-      "notes",
-      "widget",
-    ],
+    items: ["cards", "quiz", "notes"],
   },
   {
     title: "JLPT",
@@ -111,7 +102,6 @@ export const groups = [
     icon: BriefcaseBusiness,
     items: [
       "/specs",
-      "it",
       "/vocab",
       "project",
       "businessWords",
@@ -122,7 +112,6 @@ export const groups = [
   },
   { title: "Thử thách", icon: Trophy, items: ["rank", "battle"] },
   { title: "Trợ lý", icon: MessagesSquare, to: "/learn/assistant" },
-  { title: "Cài đặt", icon: Settings, to: "/learn/settings" },
 ];
 
 export const extra: Record<string, string> = {
@@ -130,7 +119,7 @@ export const extra: Record<string, string> = {
   "/study/flashcards": "Flashcards IT",
   "/quiz": "Quiz đến hạn",
   "/specs": "Đọc Spec",
-  "/vocab": "Kho từ dự án",
+  "/vocab": "Từ vựng IT & Dự án",
   "/admin": "Quản trị hệ thống",
 };
 

@@ -24,7 +24,7 @@ function PracticeFrame() {
 export default function KaiwaPage() {
   return (
     <RequireSession>
-      <div className="h-dvh overflow-hidden bg-background lg:pl-[92px]">
+      <div className="h-dvh overflow-hidden bg-background lg:pl-[96px]">
         <Sidebar />
         <Navbar />
         <PracticeFrame />

@@ -23,7 +23,7 @@ import {
   NotebookPen,
 } from "lucide-react";
 import { useAuthStore } from "@/store/useAuthStore";
-import { Topic, topics, groups, pathFor } from "./nav";
+import { Topic, topics, pathFor } from "./nav";
 import {
   Study,
   useJournal,
@@ -271,13 +271,22 @@ function Roadmap() {
                 </Link>
               ))}
               {l === "N3" && (
-                <Link
-                  className="chip"
-                  href="/learn/n3"
-                  onClick={() => patch({ level: "N3" })}
-                >
-                  {tr("Ôn trúng tủ N3 (822 từ & 1.125 câu)")}
-                </Link>
+                <>
+                  <Link
+                    className="chip"
+                    href="/learn/n3?tab=exams20"
+                    onClick={() => patch({ level: "N3" })}
+                  >
+                    {tr("20 Đề N3 (1.160 câu · có chữa)")}
+                  </Link>
+                  <Link
+                    className="chip"
+                    href="/learn/n3"
+                    onClick={() => patch({ level: "N3" })}
+                  >
+                    {tr("Ôn & Luyện đề N3 (822 từ · 1.125 câu)")}
+                  </Link>
+                </>
               )}
             </div>
           </section>
@@ -382,13 +391,6 @@ export function Academy({ topic }: { topic: Topic | "dashboard" }) {
           <>
             {topic !== "listen" && topic !== "read" && (
               <div className="title-line">
-                <small>
-                  <TrainFront size={16} />{" "}
-                  {tr(
-                    groups.find((g) => g.items?.includes(topic))?.title ||
-                      "BrSEgo",
-                  )}
-                </small>
                 <h1>{tr(topics[topic])}</h1>
               </div>
             )}

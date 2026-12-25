@@ -2,6 +2,7 @@
 import { useLocale, useTranslation } from "@/i18n/locale";
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import { StudyModeTabs, FLASHCARD_TABS, QUIZ_TABS } from "@/components/shared/StudyModeTabs";
 import {
   Level,
   Listen,
@@ -60,6 +61,7 @@ export function Skills({ topic }: { topic: string }) {
   if (options.length) options.push(...options.splice(0, (index + 1) % 3));
   return (
     <>
+      <StudyModeTabs items={FLASHCARD_TABS} />
       <div className="row">
         {list.map((x, i) => (
           <button
@@ -236,6 +238,7 @@ export function Cards() {
   });
   return (
     <>
+      <StudyModeTabs items={FLASHCARD_TABS} />
       <div className="row">
         <button
           className="chip"
@@ -416,6 +419,7 @@ export function Test({ topic }: { topic: string }) {
   if (!questions.length)
     return (
       <>
+        {topic === "quiz" && <StudyModeTabs items={QUIZ_TABS} />}
         {topic !== "bjt" && <Level />}
         <div className="panel stack">
           <h2>

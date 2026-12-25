@@ -13,7 +13,7 @@ export function MainLayout({ children }: { children: React.ReactNode }) {
         <Sidebar />
 
         {/* Main content area */}
-        <div className="lg:pl-[92px] flex flex-col min-h-screen">
+        <div className="lg:pl-[96px] flex flex-col min-h-screen">
           <Navbar />
           <main className="flex-1 py-8">
             <div className="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">

@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { useAuthStore } from "@/store/useAuthStore";
 
 import { usePathname } from "next/navigation";
-import { topics, Topic, extra } from "@/academy/nav";
+import { topics, Topic, extra, groups, pathFor } from "@/academy/nav";
 import { gamificationService } from "@/services/gamificationService";
 import { Brand } from "./Brand";
 import { Sidebar } from "./Sidebar";
@@ -97,21 +97,45 @@ export function Navbar() {
             </div>
           )}
           <span
-            className={path === "/dashboard" ? "hidden lg:block" : "truncate"}
+            className={path === "/dashboard" ? "hidden lg:flex items-center gap-1.5" : "flex items-center gap-1.5 truncate"}
           >
-            {tr(
-              extra[path] ||
-                (path.startsWith("/specs/")
-                  ? "Đọc Spec"
-                  : topics[path.split("/")[2] as Topic]) ||
-                (path === "/dashboard"
-                  ? "Dashboard"
-                  : path === "/admin"
-                    ? "Quản trị hệ thống"
-                    : path === "/study/kaiwa"
-                      ? "Kaiwa 15m"
-                      : "BrSEgo"),
-            )}
+            {(() => {
+              const pageLabel = tr(
+                extra[path] ||
+                  (path.startsWith("/specs/")
+                    ? "Đọc Spec"
+                    : topics[path.split("/")[2] as Topic]) ||
+                  (path === "/dashboard"
+                    ? "Tổng quan"
+                    : path === "/admin"
+                      ? "Quản trị hệ thống"
+                      : path === "/study/kaiwa"
+                        ? "Kaiwa 15m"
+                        : "BrSEgo"),
+              );
+              const parent = groups.find(
+                (g) =>
+                  g.items?.some((id) => {
+                    const target = pathFor(id);
+                    return path === target || path.startsWith(target + "/");
+                  }) ||
+                  (path === "/study/flashcards" && g.title === "Ôn tập") ||
+                  (path === "/study/quiz" && g.title === "Ôn tập") ||
+                  (path === "/quiz" && g.title === "Ôn tập") ||
+                  (path === "/learn/it" && g.title === "BrSE") ||
+                  (path === "/learn/widget" && g.title === "Ôn tập"),
+              );
+              if (!parent) return <span>{pageLabel}</span>;
+              return (
+                <>
+                  <span className="text-foreground/55 font-medium hidden sm:inline">
+                    {tr(parent.title)}
+                  </span>
+                  <span className="text-foreground/35 hidden sm:inline">›</span>
+                  <span className="truncate">{pageLabel}</span>
+                </>
+              );
+            })()}
           </span>
         </div>
         <div className="flex shrink-0 items-center gap-x-1 text-sm sm:text-base sm:gap-x-4 lg:gap-x-6">

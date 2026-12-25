@@ -8,6 +8,7 @@ import { vocabService } from "@/services/vocabService";
 import { flashcardService } from "@/services/flashcardService";
 import { Vocab } from "@/types/vocab";
 import { Trophy } from "lucide-react";
+import { StudyModeTabs, FLASHCARD_TABS } from "@/components/shared/StudyModeTabs";
 
 export default function FlashcardStudyRoom() {
   const tr = useTranslation();
@@ -105,11 +106,14 @@ export default function FlashcardStudyRoom() {
 
   if (!loading && !currentVocab)
     return (
-      <div className="academy panel stack">
-        <h2>{tr(error || "Chưa có thẻ IT")}</h2>
-        <Link href="/learn/it">{tr("Chọn từ IT để thêm vào sổ tay →")}</Link>
-        <Link href="/learn/cards">{tr("Mở thẻ cá nhân →")}</Link>
-      </div>
+      <>
+        <StudyModeTabs items={FLASHCARD_TABS} />
+        <div className="academy panel stack">
+          <h2>{tr(error || "Chưa có thẻ IT")}</h2>
+          <Link href="/vocab">{tr("Chọn từ IT để thêm vào sổ tay →")}</Link>
+          <Link href="/learn/cards">{tr("Mở thẻ cá nhân →")}</Link>
+        </div>
+      </>
     );
   if (!currentVocab)
     return (
@@ -119,7 +123,8 @@ export default function FlashcardStudyRoom() {
     );
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-[calc(100vh-100px)] py-10 overflow-hidden">
+    <div className="flex flex-col items-center justify-center min-h-[calc(100vh-140px)] py-6 overflow-hidden">
+      <StudyModeTabs items={FLASHCARD_TABS} />
       <div className="w-full max-w-sm mb-8 flex justify-between items-center bg-card p-4 rounded-2xl border-2 border-border">
         <span className="font-bold text-foreground/70">
           {tr("Thẻ")} {currentIndex + 1} / {vocabs.length}

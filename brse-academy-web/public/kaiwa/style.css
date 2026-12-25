@@ -815,12 +815,17 @@ body .panel mark rt {
 }
 
 
+body.embedded .brand { display: none; }
+body.embedded #days { display: none; }
 body.embedded footer a { display: none; }
-body.embedded .bar { height: 64px; }
-body.embedded .banner { margin-top: 20px; }
+body.embedded .bar { height: 48px; }
+body.embedded .banner { margin-top: 12px; padding: 18px 26px; }
+body.embedded .banner h1 { font-size: 28px; margin: 4px 0 12px; }
+body.embedded #steps { padding: 14px 0; margin-bottom: 10px; }
+body.embedded .dock { position: static; margin-top: 16px; box-shadow: none; }
 @media (max-width: 730px) {
   body.embedded .brand { display:none; }
-  body.embedded .bar { flex-wrap:nowrap; height:54px; padding-top:0; }
+  body.embedded .bar { flex-wrap:nowrap; height:48px; padding-top:0; }
   body.embedded nav { order:0; width:auto; gap:12px; font-size:13px; }
   body.embedded nav button, body.embedded .stats span { gap:4px; }
   body.embedded .stats { gap:7px; }
