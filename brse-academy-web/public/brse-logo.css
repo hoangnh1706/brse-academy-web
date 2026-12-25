@@ -1,0 +1,102 @@
+.brse-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #16324f;
+  font:
+    900 1.62rem/1 "Segoe UI",
+    system-ui,
+    sans-serif;
+  letter-spacing: -0.045em;
+  text-decoration: none;
+}
+
+/* Only invert on dark surfaces. The sign-in photo stays light in either theme. */
+.dark :is(.station-nav, header, .station-auth) .brse-logo,
+.evening header:not(.open) .brse-logo,
+.brse-logo.brse-night {
+  color: #f4f8fc;
+  --train-body: currentColor;
+  --train-glass: #16324f;
+  --train-reflection: 0.3;
+  --train-rails: #acc6db;
+  --train-accent: #ff7956;
+  font-family: system-ui, sans-serif;
+  font-weight: 750;
+  letter-spacing: -0.038em;
+}
+
+.brse-logo b {
+  font-weight: inherit;
+  color: var(--train-accent, inherit);
+}
+
+.brse-body {
+  fill: var(--train-body, none);
+}
+
+.brse-glass {
+  fill: var(--train-glass, currentColor);
+}
+
+.brse-shine {
+  opacity: var(--train-reflection, 0);
+}
+
+.brse-rails {
+  stroke: var(--train-rails, currentColor);
+}
+
+.brse-train {
+  flex: none;
+  width: var(--train-size, 36px);
+  height: auto;
+}
+
+.brse-lights {
+  transition: filter 320ms ease;
+}
+
+.brse-logo:is(:hover, :focus-visible) .brse-lights {
+  filter: brightness(1.18) drop-shadow(0 0 2px #e05a3a99);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .brse-cab {
+    animation: brse-roll 3s ease-in-out infinite;
+  }
+
+  .brse-lights {
+    animation: brse-glow 3s ease-in-out infinite;
+  }
+
+  .brse-train {
+    transition: transform 320ms ease;
+  }
+  .brse-logo:is(:hover, :focus-visible) .brse-train {
+    transform: translateY(-1px) scale(1.05);
+  }
+  .motion-paused :is(.brse-cab, .brse-lights) {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes brse-roll {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-1px);
+  }
+}
+
+@keyframes brse-glow {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.76;
+  }
+}

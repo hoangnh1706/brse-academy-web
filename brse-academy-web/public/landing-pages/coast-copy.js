@@ -1,0 +1,290 @@
+// Station numbers follow the four camera stops after the introduction.
+const coastCopy = {
+  vi: {
+    title: "Học tiếng Nhật mỗi ngày",
+    menu: "Danh mục",
+    change: "Chuyển sang tiếng Nhật",
+    start: "Vào học",
+    nav: ["Bắt đầu", "Cách học", "Lộ trình 15'", "Thử sức"],
+    headline: ["Tiếng Nhật", "mỗi ngày"],
+    tag: "Chuyến tàu tiếng Nhật",
+    sub: "Từ những câu chuyện đời thường đến buổi họp nhóm đầu tiên bằng tiếng Nhật. Luyện phản xạ nghe – nói cùng BrSEgo chỉ 15 phút mỗi ngày.",
+    speak: "Luyện nói 15 phút",
+    scroll: "Cuộn để khám phá",
+    home: "Trang chủ",
+    pause: "Tạm dừng chuyển động",
+    play: "Tiếp tục chuyển động",
+    stops: [
+      "Ga Hoa Anh Đào",
+      "Vịnh Ven Biển",
+      "Phố Đèn Lồng",
+      "Thành Phố Về Đêm",
+    ],
+    gate: "Bắt đầu từ một khung câu.",
+    quote: "Thêm một ngôn ngữ, mở ra thêm một thế giới.",
+    lead: "Học từ vựng rời rạc rất dễ quên khi vào hội thoại thật. Thay vì dịch từng từ trong đầu, hãy học cách <strong>giữ nguyên cấu trúc và thay bối cảnh</strong>.",
+    examples: [
+      [
+        "Đời thường",
+        "“Lúc đầu mình thấy <strong>dậy sớm</strong> rất khổ, nhưng giờ quen rồi.”",
+      ],
+      [
+        "Công việc",
+        "“Lúc đầu mình thấy <strong>viết đặc tả bằng tiếng Nhật</strong> rất khó, nhưng giờ quen rồi.”",
+      ],
+    ],
+    translation:
+      "Lúc đầu tuy khó, nhưng giờ mình đã nhìn thấy một thế giới mới.",
+    explore: "Chọn cách học",
+    paths: "Hôm nay, bạn muốn lên toa nào?",
+    cards: [
+      [
+        "Thẻ từ thông minh",
+        "Nhớ từ vựng theo cụm và ngữ cảnh thực tế. Đoán nghĩa trước khi lật thẻ.",
+      ],
+      [
+        "Hội thoại phản xạ",
+        "Luyện kể một chuyện trong ngày hoặc tập báo cáo tiến độ trong buổi họp đầu ngày.",
+      ],
+      [
+        "Đọc hiểu thực chiến",
+        "Từ tin nhắn giao tiếp hằng ngày đến đọc hiểu yêu cầu và tài liệu dự án phần mềm.",
+      ],
+    ],
+    routine: "Một mẫu câu. Năm tình huống.",
+    guide:
+      "Không cần học 2 tiếng mỗi ngày để rồi bỏ cuộc. Dành đúng 15 phút đi từ Nghe hiểu đến Tự nói trôi chảy:",
+    drills: [
+      [
+        "Nghe câu mẫu",
+        "Chọn một chủ đề gần gũi. Nghe chậm một lượt để bắt âm, rồi nghe lại ở tốc độ người bản xứ.",
+        "3 phút",
+      ],
+      [
+        "Tách khung câu",
+        "Nhận diện cấu trúc ngữ pháp cốt lõi và những cụm từ có thể thay thế linh hoạt.",
+        "2 phút",
+      ],
+      [
+        "Đặt 5 câu của bạn",
+        "Áp dụng khung câu để viết 5 câu thật về bản thân, việc học hoặc dự án đang làm.",
+        "5 phút",
+      ],
+      [
+        "Che chữ & nói",
+        "Ẩn phần tiếng Nhật, nhìn gợi ý tiếng Việt và nói lại thật tự nhiên mà không nhìn bài.",
+        "5 phút",
+      ],
+    ],
+    reminder: "Ngày mai, hệ thống sẽ nhắc bạn ôn lại trong 2 phút.",
+    begin: "Bắt đầu 15 phút đầu tiên",
+    nightQuote: "Học thêm một ngôn ngữ mới là sống thêm một cuộc đời mới.",
+    end: "Đến lượt bạn.",
+    closing:
+      "Ánh đèn đã lên. Trước khi khép lại một ngày, bạn có muốn thử kể một điều đã xảy ra hôm nay bằng tiếng Nhật không?",
+    try: "Thử nói ngay",
+    footer:
+      "Nền tảng luyện tiếng Nhật thực chiến từ giao tiếp đời thường đến môi trường dự án phần mềm.",
+    links: [
+      "Thẻ từ",
+      "Luyện nói",
+      "Trắc nghiệm",
+      "Đọc tài liệu",
+      "Tổng quan",
+      "Đăng nhập",
+      "Đăng ký",
+    ],
+    quick: "Liên kết nhanh",
+    account: "Tài khoản",
+    top: "Về đầu trang",
+  },
+  ja: {
+    title: "毎日、日本語を。",
+    menu: "メニュー",
+    change: "英語に切り替える",
+    start: "学習する",
+    nav: ["はじめに", "学び方", "15分の流れ", "挑戦する"],
+    headline: ["毎日、", "日本語を。"],
+    tag: "日本語の旅",
+    sub: "日常のちょっとした会話から、初めて日本語で参加する朝会まで。BrSEgoで毎日15分、聞いてすぐに言葉が出てくるように練習しましょう。",
+    speak: "15分の会話練習",
+    scroll: "スクロールして進む",
+    home: "ホーム",
+    pause: "動きを止める",
+    play: "動きを再開する",
+    stops: ["桜の駅", "海辺の入り江", "提灯の通り", "夜の街"],
+    gate: "一つの文型から始めよう。",
+    quote: "",
+    lead: "単語だけを覚えても、会話になるとなかなか出てきません。一語ずつ訳す代わりに、<strong>文の形はそのままに、場面を変えて</strong>練習してみましょう。",
+    examples: [
+      [
+        "日常",
+        "「最初は<strong>早起きする</strong>のがつらかったんですが、今は慣れました。」",
+      ],
+      [
+        "仕事",
+        "「最初は<strong>日本語で仕様書を書く</strong>のが難しかったんですが、今は慣れました。」",
+      ],
+    ],
+    translation: "",
+    explore: "学び方を選ぶ",
+    paths: "今日はどの車両に乗りますか？",
+    cards: [
+      [
+        "単語カード",
+        "場面ごとに表現をまとめて覚えます。カードをめくる前に意味を思い出してみましょう。",
+      ],
+      [
+        "ロールプレイ",
+        "今日の出来事を話したり、短い朝会で進捗を報告したりしてみましょう。",
+      ],
+      [
+        "実践読解",
+        "日常のメッセージから、開発現場の要件や仕様書まで、実際に使う文章を読みます。",
+      ],
+    ],
+    routine: "一つの文型、五つの場面。",
+    guide:
+      "毎日2時間と意気込んで挫折するより、まずは15分。聞いて理解するところから、自分の言葉で話すところまで進みます。",
+    drills: [
+      [
+        "例文を聞く",
+        "身近な話題を選び、まずはゆっくり、次は自然な速さで聞きましょう。",
+        "3分",
+      ],
+      [
+        "文の型を見つける",
+        "文の軸となる文法と、入れ替えられる表現を見分けましょう。",
+        "2分",
+      ],
+      [
+        "自分の例文を五つ作る",
+        "同じ型を使い、自分の生活や勉強、担当している仕事について五つの文を書きましょう。",
+        "5分",
+      ],
+      [
+        "文字を隠して話す",
+        "日本語を隠し、ベトナム語のヒントだけを見て、自然に言ってみましょう。",
+        "5分",
+      ],
+    ],
+    reminder: "明日は2分間の復習をお知らせします。",
+    begin: "最初の15分を始める",
+    nightQuote: "",
+    end: "今度はあなたの番です。",
+    closing:
+      "街に明かりがともりました。一日を終える前に、今日あったことを一つ、日本語で話してみませんか。",
+    try: "今すぐ話してみる",
+    footer:
+      "日常会話からITプロジェクトの現場まで、実際に使える日本語を練習できる学習サイトです。",
+    links: [
+      "単語カード",
+      "会話練習",
+      "クイズ",
+      "資料を読む",
+      "学習状況",
+      "ログイン",
+      "新規登録",
+    ],
+    quick: "学習メニュー",
+    account: "アカウント",
+    top: "ページ上部へ",
+  },
+  en: {
+    title: "Japanese, every day",
+    menu: "Menu",
+    change: "Switch to Vietnamese",
+    start: "Start learning",
+    nav: ["Start", "How to learn", "15-minute plan", "Try it"],
+    headline: ["Japanese,", "every day"],
+    tag: "The Japanese line",
+    sub: "From everyday stories to your first stand-up in Japanese. Practice listening and responding with BrSEgo in just 15 minutes a day.",
+    speak: "Speak for 15 minutes",
+    scroll: "Scroll to explore",
+    home: "Home",
+    pause: "Pause motion",
+    play: "Resume motion",
+    stops: [
+      "Cherry Blossom Station",
+      "Seaside Bay",
+      "Lantern Street",
+      "City Lights",
+    ],
+    gate: "Start with one sentence pattern.",
+    quote: "A new language opens up a new world.",
+    lead: "Words learned in isolation can slip away in conversation. Instead of translating word by word, <strong>keep the pattern and change the setting</strong>.",
+    examples: [
+      [
+        "Daily life",
+        "“I found <strong>getting up early</strong> tough at first, but now I’m used to it.”",
+      ],
+      [
+        "At work",
+        "“I found <strong>writing specs in Japanese</strong> difficult at first, but now I’m used to it.”",
+      ],
+    ],
+    translation: "It was hard at first, but now I can see a whole new world.",
+    explore: "Choose how to learn",
+    paths: "Which carriage will you board today?",
+    cards: [
+      [
+        "Smart flashcards",
+        "Learn phrases in real situations. Guess the meaning before you flip the card.",
+      ],
+      [
+        "Conversation roleplay",
+        "Tell a story from your day or practice a short stand-up meeting.",
+      ],
+      [
+        "Real-world reading",
+        "Read everything from everyday messages to requirements and IT project documents.",
+      ],
+    ],
+    routine: "One pattern. Five situations.",
+    guide:
+      "Skip the two-hour routine that’s hard to keep up. In 15 minutes, go from understanding what you hear to saying it yourself.",
+    drills: [
+      [
+        "Listen to a sentence",
+        "Pick a familiar topic. Listen slowly once to catch the sounds, then again at a natural pace.",
+        "3 min",
+      ],
+      [
+        "Find the pattern",
+        "Identify the grammar that holds the sentence together and the phrases you can swap out.",
+        "2 min",
+      ],
+      [
+        "Write five sentences",
+        "Use the pattern to write five true sentences about your life, studies or current project.",
+        "5 min",
+      ],
+      [
+        "Hide the text and speak",
+        "Hide the Japanese and retell each sentence naturally using only the Vietnamese hints.",
+        "5 min",
+      ],
+    ],
+    reminder: "Tomorrow we’ll remind you to spend two minutes reviewing.",
+    begin: "Start your first 15 minutes",
+    nightQuote: "To learn a new language is to live a new life.",
+    end: "Your turn.",
+    closing:
+      "The city lights are on. Before you call it a day, can you tell one story about today in Japanese?",
+    try: "Try speaking now",
+    footer:
+      "Practice Japanese for real situations, from everyday conversations to IT projects.",
+    links: [
+      "Flashcards",
+      "Speaking",
+      "Quiz",
+      "Read documents",
+      "Dashboard",
+      "Sign in",
+      "Sign up",
+    ],
+    quick: "Quick links",
+    account: "Account",
+    top: "Back to top",
+  },
+};

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BrSEgo | Học tiếng Nhật mỗi ngày</title>
+    <meta
+      name="description"
+      content="Luyện nói tiếng Nhật mỗi ngày với BrSEgo."
+    />
+    <link rel="stylesheet" href="/brse-logo.css" />
+    <link rel="stylesheet" href="coast.css" />
+    <script defer src="coast-copy.js"></script>
+    <script defer src="coast-art.js"></script>
+    <script defer src="secret-pathways-assets/three.min.js"></script>
+    <script defer src="railway-3d.js"></script>
+    <script defer src="coast.js"></script>
+  </head>
+  <body>
+    <div id="world" aria-hidden="true">
+      <canvas id="journey"></canvas>
+      <svg id="sky" viewBox="0 0 1600 1000" preserveAspectRatio="none"></svg>
+      <div class="paper"></div>
+      <div class="veil"></div>
+    </div>
+    <header>
+      <a href="#home" class="logo brse-logo">
+        <svg class="brse-train" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" fill="none" aria-hidden="true">
+          <path class="brse-rails" d="M13 32l-5 5.5M27 32l5 5.5M11 35h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+          <g class="brse-cab">
+            <path class="brse-body" d="M5.5 24.5V14C5.5 5.4 10 2.5 20 2.5S34.5 5.4 34.5 14v10.5c0 4-2.8 6-6.5 6H12c-3.7 0-6.5-2-6.5-6Z" stroke="currentColor" stroke-width="2.6" />
+            <rect x="15.5" y="5" width="9" height="2.5" rx="1.25" fill="#E05A3A" />
+            <path class="brse-glass" d="M8.2 16.8 9 12c.4-2 1.6-2.8 3.8-2.8h14.4c2.2 0 3.4.8 3.8 2.8l.8 4.8q.4 2.6-2.4 3.1a57 57 0 0 1-18.8 0q-2.8-.5-2.4-3.1Z" fill="currentColor" />
+            <path class="brse-shine" d="M17 11h3l-6 7h-3zM22 11h1.5l-6 7H16z" fill="#94C6E6" opacity="0" />
+            <g class="brse-lights" fill="#E05A3A">
+              <circle cx="12" cy="25" r="2.25" />
+              <circle cx="28" cy="25" r="2.25" />
+            </g>
+          </g>
+        </svg>
+        <span>BrSE<b>go</b></span>
+      </a>
+      <nav id="nav"></nav>
+      <button id="appearance" type="button"></button>
+      <button id="language">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9.5" />
+          <ellipse cx="12" cy="12" rx="4.5" ry="9.5" />
+          <path d="M3 12h18" /></svg
+        ><span>VI</span>
+      </button>
+      <a id="enter" class="pill" href="/dashboard" target="_top"></a>
+      <button id="menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20" /></svg>
+      </button>
+    </header>
+    <main>
+      <section id="home"><div class="hero"></div></section>
+      <section id="gate"><div class="story"></div></section>
+      <section id="pathways"><div class="paths"></div></section>
+      <section id="lessons"><div class="routine"></div></section>
+      <section id="eternity"><div class="final"></div></section>
+    </main>
+    <div id="controls">
+      <a class="down" href="#gate"></a>
+      <div id="rail"></div>
+      <button id="pause"></button>
+    </div>
+    <footer></footer>
+  </body>
+</html>

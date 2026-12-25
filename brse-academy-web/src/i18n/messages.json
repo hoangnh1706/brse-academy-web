@@ -1,0 +1,2712 @@
+{
+  "Từ hôm nay ·": [
+    "今日の単語 ·",
+    "Word of the day ·"
+  ],
+  "Viết tay và xem từng nét": [
+    "手書き検索と筆順",
+    "Draw a kanji and see its stroke order"
+  ],
+  "Từ vựng": [
+    "単語",
+    "Vocabulary"
+  ],
+  "Tìm theo nghĩa và cách đọc": [
+    "意味や読み方で検索",
+    "Search by meaning or reading"
+  ],
+  "Ngữ pháp": [
+    "文法",
+    "Grammar"
+  ],
+  "Học cấu trúc qua câu mẫu": [
+    "例文から文型を学ぶ",
+    "Learn patterns from examples"
+  ],
+  "Nghe, nhắc lại và ghi âm": [
+    "聞いて、まねして、録音する",
+    "Listen, repeat and record"
+  ],
+  "Lộ trình JLPT": [
+    "JLPT学習プラン",
+    "JLPT roadmap"
+  ],
+  "Luyện theo cấp độ N5 – N1": [
+    "N5〜N1のレベル別練習",
+    "Practice by level from N5 to N1"
+  ],
+  "Đọc Spec": [
+    "仕様書を読む",
+    "Read specs",
+    "Đọc đặc tả"
+  ],
+  "Phân tích tài liệu dự án": [
+    "プロジェクト資料を読み解く",
+    "Explore project documents"
+  ],
+  "BRSEGO / HÀNH TRÌNH": [
+    "BRSEGO / 学習の旅",
+    "BRSEGO / YOUR JOURNEY"
+  ],
+  "Chào": [
+    "こんにちは、",
+    "Hello"
+  ],
+  "bạn": [
+    "学習者",
+    "there"
+  ],
+  "cùng học nhé": [
+    "一緒に学びましょう",
+    "let’s study together"
+  ],
+  "Kaiwa 15 phút": [
+    "会話練習 15分",
+    "15-minute speaking practice"
+  ],
+  "Học tiếp ·": [
+    "続きから ·",
+    "Continue ·"
+  ],
+  "Mục tiêu hôm nay": [
+    "今日の目標",
+    "Today’s goal"
+  ],
+  "lượt": [
+    "回",
+    "rounds"
+  ],
+  "Thẻ đến hạn": [
+    "復習するカード",
+    "Cards due"
+  ],
+  "thẻ": [
+    "枚",
+    "cards"
+  ],
+  "Sổ tay cá nhân": [
+    "マイノート",
+    "My notebook"
+  ],
+  "mục": [
+    "件",
+    "items"
+  ],
+  "Góc học tập": [
+    "学習メニュー",
+    "Study tools"
+  ],
+  "Đấu trí": [
+    "対戦",
+    "Word battle"
+  ],
+  "Xem bảng xếp hạng →": [
+    "ランキングを見る →",
+    "View leaderboard →"
+  ],
+  "Chọn một cấp làm mục tiêu. Kết quả của các bài đã hoàn thành được lưu trên trình duyệt này.": [
+    "目標のレベルを選んでください。完了した練習の結果はこのブラウザーに保存されます。",
+    "Choose a target level. Completed exercises are saved in this browser."
+  ],
+  "Quiz từ vựng": [
+    "語彙クイズ",
+    "Vocabulary quiz",
+    "Trắc nghiệm từ vựng"
+  ],
+  "Đọc hiểu": [
+    "読解",
+    "Reading"
+  ],
+  "read ·": [
+    "読解 ·",
+    "Reading ·"
+  ],
+  "Ga tàu": [
+    "駅",
+    "Train station"
+  ],
+  "Cuối tuần": [
+    "週末",
+    "Weekend"
+  ],
+  "Đổi lịch": [
+    "予定変更",
+    "Schedule change"
+  ],
+  "Mua sắm": [
+    "買い物",
+    "Shopping"
+  ],
+  "Chính sách": [
+    "方針",
+    "Policy"
+  ],
+  "Nghe hiểu": [
+    "聴解",
+    "Listening"
+  ],
+  "listen ·": [
+    "聴解 ·",
+    "Listening ·"
+  ],
+  "Thi thử": [
+    "模擬試験",
+    "Mock test"
+  ],
+  "Nhập môn": [
+    "入門",
+    "Beginner"
+  ],
+  "Sơ cấp": [
+    "初級",
+    "Elementary"
+  ],
+  "Trung cấp": [
+    "中級",
+    "Intermediate"
+  ],
+  "Trung cao cấp": [
+    "中上級",
+    "Upper intermediate"
+  ],
+  "Nâng cao": [
+    "上級",
+    "Advanced"
+  ],
+  "Đang học": [
+    "学習中",
+    "Current level"
+  ],
+  "Chọn cấp này": [
+    "このレベルを選ぶ",
+    "Choose level"
+  ],
+  "Nhật ký luyện tập": [
+    "学習履歴",
+    "Study history"
+  ],
+  "Làm quiz đầu tiên →": [
+    "初めてのクイズに挑戦 →",
+    "Take your first quiz →",
+    "Làm bài trắc nghiệm đầu tiên →"
+  ],
+  "Không tải được dữ liệu Kanji. Hãy tải lại trang.": [
+    "漢字を読み込めません。再読み込みしてください。",
+    "Could not load kanji. Reload the page."
+  ],
+  "Đang mở kho Kanji…": [
+    "漢字を読み込み中…",
+    "Loading kanji…"
+  ],
+  "214 bộ thủ": [
+    "部首一覧（214種）",
+    "214 radicals"
+  ],
+  "Bộ": [
+    "部首",
+    "Radical"
+  ],
+  "Tra chữ viết tay": [
+    "手書き検索",
+    "Handwriting search"
+  ],
+  "Viết theo thứ tự nét, sau đó chọn Tìm chữ. Kết quả gần đúng trong kho": [
+    "筆順通りに書き、「検索」を押してください。候補の検索対象は",
+    "Draw in stroke order, then press Search. Approximate matches from"
+  ],
+  "chữ.": [
+    "字です。",
+    "characters."
+  ],
+  "Đúng chữ mẫu!": [
+    "お手本通りです！",
+    "You matched the example!"
+  ],
+  "Viết Kanji": [
+    "漢字練習",
+    "Write kanji"
+  ],
+  "Chưa tìm được chữ phù hợp. Hãy kiểm tra số nét.": [
+    "候補がありません。画数を確認してください。",
+    "No match. Check the stroke count."
+  ],
+  "Tìm chữ ·": [
+    "検索 ·",
+    "Search ·"
+  ],
+  "Hoàn tác": [
+    "一画戻す",
+    "Undo"
+  ],
+  "Xóa": [
+    "消去",
+    "Clear"
+  ],
+  "Đồ nét": [
+    "なぞり書き",
+    "Trace"
+  ],
+  "nét · Bộ": [
+    "画 · 部首",
+    "strokes · Radical"
+  ],
+  "Bỏ khỏi phiếu": [
+    "用紙から外す",
+    "Remove from sheet"
+  ],
+  "Thêm vào phiếu": [
+    "用紙に追加",
+    "Add to sheet"
+  ],
+  "Tìm mọi cấp bằng Kanji, kana hoặc âm Hán Việt": [
+    "漢字・かな・漢越音で全レベルを検索",
+    "Search all levels by kanji, kana or Sino-Vietnamese reading"
+  ],
+  "chữ": [
+    "字",
+    "characters"
+  ],
+  "Ôn thẻ đã lưu": [
+    "保存したカードを復習",
+    "Review saved cards"
+  ],
+  "In / PDF ·": [
+    "印刷 / PDF ·",
+    "Print / PDF ·"
+  ],
+  "Xem thêm": [
+    "もっと見る",
+    "Show more"
+  ],
+  "Chưa có chữ phù hợp trong bộ lọc.": [
+    "条件に合う漢字がありません。",
+    "No kanji match these filters."
+  ],
+  "Dữ liệu và giấy phép · KanjiVG, kanji-data, Unicode": [
+    "データとライセンス · KanjiVG、kanji-data、Unicode",
+    "Data and licenses · KanjiVG, kanji-data, Unicode"
+  ],
+  "BrSEgo · Phiếu luyện viết": [
+    "BrSEgo · 書き取り練習",
+    "BrSEgo · Writing sheet"
+  ],
+  "Hiện": [
+    "表示",
+    "Show"
+  ],
+  "Ẩn": [
+    "非表示",
+    "Hide"
+  ],
+  "Đang tải…": [
+    "読み込み中…",
+    "Loading…"
+  ],
+  "Không tải được kho mở rộng.": [
+    "追加データを読み込めません。",
+    "Could not load the extended library."
+  ],
+  "Câu đã tạo": [
+    "作成した文",
+    "My sentence"
+  ],
+  "Tự tạo": [
+    "自作",
+    "Custom"
+  ],
+  "Từ hoặc câu tiếng Nhật": [
+    "日本語の単語や例文",
+    "Japanese word or sentence"
+  ],
+  "Nghĩa hoặc ghi chú": [
+    "意味やメモ",
+    "Meaning or notes"
+  ],
+  "Lưu thẻ": [
+    "カードを保存",
+    "Save card"
+  ],
+  "Ôn tập": [
+    "復習",
+    "Review"
+  ],
+  "Xuất JSON": [
+    "JSONを書き出す",
+    "Export JSON"
+  ],
+  "Nhập JSON": [
+    "JSONを読み込む",
+    "Import JSON"
+  ],
+  "Tệp vượt quá 3 MB.": [
+    "ファイルが3 MBを超えています。",
+    "File exceeds 3 MB."
+  ],
+  "Đã thêm": [
+    "追加済み",
+    "Added"
+  ],
+  "thẻ mới.": [
+    "枚の新しいカード",
+    "new cards."
+  ],
+  "Tệp không hợp lệ. Mỗi thẻ cần có jp và vi.": [
+    "形式が無効です。各カードにjpとviが必要です。",
+    "Invalid file. Each card needs jp and vi."
+  ],
+  "Tìm trong cấp hiện tại theo tiếng Nhật, romaji hoặc tiếng Anh": [
+    "選択したレベルを日本語・ローマ字・英語で検索",
+    "Search this level in Japanese, romaji or English"
+  ],
+  "Tìm theo tiếng Nhật, cách đọc hoặc nghĩa tiếng Việt": [
+    "日本語・読み方・意味で検索",
+    "Search by Japanese, reading or meaning"
+  ],
+  "Cơ bản · VI": [
+    "基本",
+    "Core"
+  ],
+  "Mở rộng · EN": [
+    "拡張 · EN",
+    "Extended · EN"
+  ],
+  "Đường cao độ theo cách đọc Tokyo. Số 0 chỉ âm bằng. Số khác chỉ vị trí hạ giọng sau mora tương ứng. Dấu + là trợ từ đi sau.": [
+    "東京式アクセントです。0は平板型、ほかの数字はその拍の後で音が下がる位置を示します。＋は後続の助詞です。",
+    "Tokyo pitch accent. Zero means flat. Other numbers indicate the mora after which pitch drops. + marks the following particle."
+  ],
+  "Nguồn OpenJLPT · CC BY-SA 4.0": [
+    "出典 OpenJLPT · CC BY-SA 4.0",
+    "Source OpenJLPT · CC BY-SA 4.0"
+  ],
+  "BrSEgo · Cấp độ tham khảo": [
+    "BrSEgo · 参考レベル",
+    "BrSEgo · Suggested level"
+  ],
+  "Phân tích": [
+    "分析",
+    "Analyze"
+  ],
+  "Xem thêm 24 mục": [
+    "さらに24件表示",
+    "Show 24 more"
+  ],
+  "Chưa có mục phù hợp.": [
+    "該当する項目がありません。",
+    "No matches."
+  ],
+  "Mở kho từ vựng →": [
+    "単語帳を開く →",
+    "Open vocabulary →"
+  ],
+  "Từ điển": [
+    "辞書形",
+    "Dictionary"
+  ],
+  "Lịch sự": [
+    "丁寧形",
+    "Polite"
+  ],
+  "Quá khứ": [
+    "過去形",
+    "Past"
+  ],
+  "Phủ định": [
+    "否定形",
+    "Negative"
+  ],
+  "Khả năng": [
+    "可能形",
+    "Potential"
+  ],
+  "Ý chí": [
+    "意向形",
+    "Volitional"
+  ],
+  "Tách câu": [
+    "文を分解",
+    "Split sentence"
+  ],
+  "Hỏi trợ lý": [
+    "アシスタントに質問",
+    "Ask assistant"
+  ],
+  "Phân tách trên thiết bị. Nghĩa và vai trò gợi ý được tra theo kho từ hiện có.": [
+    "端末上で文を分解し、収録語から意味や役割を表示します。",
+    "Segmentation runs on your device. Suggested meanings and roles come from the local library."
+  ],
+  "Đuôi lịch sự": [
+    "丁寧語尾",
+    "Polite ending"
+  ],
+  "Quá khứ lịch sự": [
+    "丁寧な過去形",
+    "Polite past"
+  ],
+  "Học sinh, sinh viên": [
+    "学生",
+    "Student"
+  ],
+  "Tôi": [
+    "私",
+    "I"
+  ],
+  "Chưa có trong kho": [
+    "未収録",
+    "Not in the library"
+  ],
+  "Bảng chữ cái": [
+    "かな一覧",
+    "Kana"
+  ],
+  "Kanji & bộ thủ": [
+    "漢字と部首",
+    "Kanji & radicals"
+  ],
+  "Từ vựng JLPT": [
+    "JLPT語彙",
+    "JLPT vocabulary"
+  ],
+  "Phân tích câu": [
+    "文の分析",
+    "Sentence analysis"
+  ],
+  "Chia thể": [
+    "活用",
+    "Conjugation"
+  ],
+  "Trợ từ": [
+    "助詞",
+    "Particles"
+  ],
+  "Từ điển trọng âm": [
+    "アクセント辞典",
+    "Pitch dictionary"
+  ],
+  "Hội thoại tình huống": [
+    "場面別会話",
+    "Roleplay"
+  ],
+  "Thẻ cá nhân": [
+    "マイカード",
+    "My cards"
+  ],
+  "Sổ tay": [
+    "ノート",
+    "Notebook"
+  ],
+  "Quiz theo cấp": [
+    "レベル別クイズ",
+    "Quiz by level",
+    "Trắc nghiệm theo cấp"
+  ],
+  "Luyện thi JLPT": [
+    "JLPT対策",
+    "JLPT practice"
+  ],
+  "Từ vựng IT": [
+    "IT用語",
+    "IT vocabulary"
+  ],
+  "Giao tiếp dự án": [
+    "プロジェクト会話",
+    "Project conversations"
+  ],
+  "Ngữ pháp BJT": [
+    "BJT文法",
+    "BJT grammar"
+  ],
+  "Từ vựng BJT": [
+    "BJT語彙",
+    "BJT vocabulary"
+  ],
+  "Nghe hiểu BJT": [
+    "BJT聴解",
+    "BJT listening"
+  ],
+  "Luyện đề BJT": [
+    "BJT模擬試験",
+    "BJT practice test"
+  ],
+  "Bảng xếp hạng": [
+    "ランキング",
+    "Leaderboard"
+  ],
+  "Cài đặt": [
+    "設定",
+    "Settings"
+  ],
+  "Trợ lý học tập": [
+    "学習アシスタント",
+    "Study assistant"
+  ],
+  "Tiện ích hôm nay": [
+    "今日の学習",
+    "Today’s study tools"
+  ],
+  "Học tiếng Nhật": [
+    "日本語学習",
+    "Learn Japanese"
+  ],
+  "Luyện kỹ năng": [
+    "スキル練習",
+    "Practice skills"
+  ],
+  "Tiếng Nhật BrSE": [
+    "BrSEの日本語",
+    "Japanese for BrSE"
+  ],
+  "Thử thách": [
+    "チャレンジ",
+    "Challenges"
+  ],
+  "Quiz đến hạn": [
+    "復習クイズ",
+    "Review quiz",
+    "Bài ôn đến hạn"
+  ],
+  "Kho từ dự án": [
+    "プロジェクト用語集",
+    "Project glossary"
+  ],
+  "Chuyện hôm nay": [
+    "今日の出来事",
+    "Today’s story"
+  ],
+  "Hôm nay của bạn thế nào?": [
+    "今日はどんな一日でしたか。",
+    "How was your day?"
+  ],
+  "Sáng nay mình lỡ tàu nhưng vẫn đến lớp kịp.": [
+    "朝、電車に乗り遅れましたが、授業には間に合いました。",
+    "I missed the train this morning, but made it to class on time."
+  ],
+  "Họp đầu ngày": [
+    "朝会",
+    "Daily stand-up"
+  ],
+  "Bạn cho biết tiến độ hôm qua và kế hoạch hôm nay nhé.": [
+    "昨日の進捗と今日の予定を教えてください。",
+    "What did you work on yesterday and what’s planned for today?"
+  ],
+  "Hôm qua tôi đã sửa màn hình đăng nhập. Hôm nay tôi sẽ kiểm tra hoạt động của màn hình này.": [
+    "昨日はログイン画面を修正しました。今日は動作を確認します。",
+    "I fixed the login page yesterday. Today I’ll check that it works."
+  ],
+  "Nghe đối phương": [
+    "相手の声を聞く",
+    "Listen to partner"
+  ],
+  "Nghe mẫu": [
+    "例を聞く",
+    "Listen to example"
+  ],
+  "Thu gọn": [
+    "閉じる",
+    "Collapse"
+  ],
+  "Gợi ý trả lời": [
+    "回答例",
+    "Suggested response"
+  ],
+  "Xem lời và nghĩa": [
+    "本文と意味を見る",
+    "Show text and meaning"
+  ],
+  "Hiện chữ": [
+    "文字を表示",
+    "Show text"
+  ],
+  "Che chữ": [
+    "文字を隠す",
+    "Hide text"
+  ],
+  "Nghe một lượt, sau đó bắt chước nhịp câu và ghi lại.": [
+    "一度聞いてから、リズムをまねて録音しましょう。",
+    "Listen once, then imitate the rhythm and record yourself."
+  ],
+  "Ghi âm câu trả lời của bạn rồi đối chiếu với gợi ý.": [
+    "自分の答えを録音して、回答例と比べましょう。",
+    "Record your response and compare it with the example."
+  ],
+  "Đã ghi nhận buổi luyện.": [
+    "練習を記録しました。",
+    "Practice saved."
+  ],
+  "Đã luyện": [
+    "練習済み",
+    "Practiced"
+  ],
+  "Hoàn thành": [
+    "完了",
+    "Complete"
+  ],
+  "Chính xác!": [
+    "正解！",
+    "Correct!"
+  ],
+  "Đáp án đúng là": [
+    "正解は",
+    "Correct answer"
+  ],
+  "Chỉ xem đến hạn": [
+    "期限の来たカードのみ",
+    "Due only"
+  ],
+  "Ôn tất cả": [
+    "すべて復習",
+    "Review all"
+  ],
+  "VI → JP": [
+    "意味 → 日本語",
+    "Meaning → Japanese"
+  ],
+  "JP → VI": [
+    "日本語 → 意味",
+    "Japanese → Meaning"
+  ],
+  "Sổ tay (": [
+    "ノート (",
+    "Notebook ("
+  ],
+  "Còn": [
+    "残り",
+    "Remaining"
+  ],
+  "thẻ ·": [
+    "枚 ·",
+    "cards ·"
+  ],
+  "Chạm thẻ hoặc nhấn Space để lật": [
+    "カードをタップするかスペースキーで裏返す",
+    "Tap the card or press Space to flip"
+  ],
+  "X · Ôn sau 10 phút": [
+    "X · 10分後に復習",
+    "X · Review in 10 minutes"
+  ],
+  "Z · Đã nhớ": [
+    "Z · 覚えた",
+    "Z · Remembered"
+  ],
+  "Đã nhớ": [
+    "覚えた",
+    "Remembered"
+  ],
+  "Chưa có thẻ đến hạn": [
+    "復習するカードはありません",
+    "No cards due"
+  ],
+  "Lần ôn tiếp theo ·": [
+    "次の復習 ·",
+    "Next review ·"
+  ],
+  "Thêm từ vào sổ tay →": [
+    "ノートに単語を追加 →",
+    "Add words to your notebook →"
+  ],
+  "Cách đọc của": [
+    "読み方：",
+    "Reading of"
+  ],
+  "Bài thi ngắn tự luyện": [
+    "ミニ模試",
+    "Short practice test"
+  ],
+  "Từ vựng ·": [
+    "語彙 ·",
+    "Vocabulary ·"
+  ],
+  "Từ vựng, ngữ pháp và nghe hiểu. Thời gian tính chung, trung bình 30 giây mỗi câu. Nội dung do BrSEgo biên soạn, không quy đổi thành điểm thi chính thức.": [
+    "語彙・文法・聴解の問題です。制限時間は全体で1問平均30秒です。BrSEgo独自の練習で、公式得点には換算できません。",
+    "Vocabulary, grammar and listening. The shared timer allows an average of 30 seconds per question. This BrSEgo exercise does not award an official score."
+  ],
+  "8 câu luyện nghĩa và cách đọc. Xem giải thích ngay sau khi chọn.": [
+    "意味と読み方の8問。答えるとすぐに解説が表示されます。",
+    "Eight questions on meanings and readings. See explanations as you go."
+  ],
+  "Bắt đầu": [
+    "始める",
+    "Start"
+  ],
+  "Kết quả ·": [
+    "結果 ·",
+    "Results ·"
+  ],
+  "Làm lại": [
+    "もう一度",
+    "Retry"
+  ],
+  "Đúng": [
+    "正解",
+    "Correct"
+  ],
+  "Cần ôn": [
+    "要復習",
+    "Review needed"
+  ],
+  "Bạn chọn": [
+    "選んだ答え",
+    "You chose"
+  ],
+  "· Đáp án": [
+    "· 正解",
+    "· Answer"
+  ],
+  "Câu": [
+    "問題",
+    "Question"
+  ],
+  "Nghe đoạn văn": [
+    "音声を聞く",
+    "Listen to passage"
+  ],
+  "Nộp bài": [
+    "提出",
+    "Submit"
+  ],
+  "Tiếp theo": [
+    "次へ",
+    "Next"
+  ],
+  "Thiết bị không cho phép lưu tiến độ.": [
+    "この端末では進捗を保存できません。",
+    "This device cannot save progress."
+  ],
+  "Đã lưu bài trên máy. Chưa đồng bộ XP.": [
+    "端末に保存しました。XPは未同期です。",
+    "Saved on this device. XP sync pending."
+  ],
+  "Đã bỏ khỏi sổ tay": [
+    "ノートから削除しました",
+    "Removed from notebook"
+  ],
+  "Đã lưu vào sổ tay và thẻ cá nhân": [
+    "ノートとマイカードに保存しました",
+    "Saved to notebook and cards"
+  ],
+  "Đã lưu": [
+    "保存済み",
+    "Saved"
+  ],
+  "Lưu": [
+    "保存",
+    "Save"
+  ],
+  "Trình duyệt chưa hỗ trợ đọc tiếng Nhật.": [
+    "ブラウザーが日本語の読み上げに対応していません。",
+    "Japanese speech is unavailable in this browser."
+  ],
+  "Hãy kiểm tra giọng đọc tiếng Nhật trên thiết bị.": [
+    "端末の日本語音声を確認してください。",
+    "Check the Japanese voice on your device."
+  ],
+  "Không thể ghi âm. Hãy kiểm tra quyền micro.": [
+    "録音できません。マイクの許可を確認してください。",
+    "Cannot record. Check microphone permissions."
+  ],
+  "Dừng ghi": [
+    "録音停止",
+    "Stop recording"
+  ],
+  "Ghi âm": [
+    "録音",
+    "Record"
+  ],
+  "Giao diện": [
+    "外観",
+    "Appearance"
+  ],
+  "Sáng": [
+    "ライト",
+    "Light"
+  ],
+  "Tối": [
+    "ダーク",
+    "Dark"
+  ],
+  "Theo máy": [
+    "システム設定",
+    "System"
+  ],
+  "Màu nhấn": [
+    "アクセントカラー",
+    "Accent color"
+  ],
+  "Đỏ cam": [
+    "朱色",
+    "Coral"
+  ],
+  "Biển": [
+    "海",
+    "Ocean"
+  ],
+  "Thông": [
+    "松",
+    "Pine"
+  ],
+  "Gỗ": [
+    "木",
+    "Wood"
+  ],
+  "Kiểu chữ Nhật": [
+    "日本語フォント",
+    "Japanese font"
+  ],
+  "Mặc định": [
+    "標準",
+    "Default"
+  ],
+  "Đơn cách": [
+    "等幅",
+    "Monospace"
+  ],
+  "Cỡ chữ ·": [
+    "文字サイズ ·",
+    "Font size ·"
+  ],
+  "Học tập": [
+    "学習",
+    "Study"
+  ],
+  "Mục tiêu mỗi ngày": [
+    "毎日の目標",
+    "Daily goal"
+  ],
+  "lượt luyện": [
+    "回",
+    "practice rounds"
+  ],
+  "Giọng tiếng Nhật": [
+    "日本語の音声",
+    "Japanese voice"
+  ],
+  "Mặc định trên máy": [
+    "端末の標準音声",
+    "Device default"
+  ],
+  "Tốc độ đọc": [
+    "読み上げ速度",
+    "Speech rate"
+  ],
+  "Nghe thử": [
+    "試聴",
+    "Preview"
+  ],
+  "Hiện cách đọc từ vựng": [
+    "単語の読み方を表示",
+    "Show vocabulary readings"
+  ],
+  "Hiện từ trong ngày ở dashboard": [
+    "ホームに今日の単語を表示",
+    "Show word of the day on the dashboard",
+    "Hiện từ trong ngày ở trang tổng quan"
+  ],
+  "Cài đặt, sổ tay cá nhân và lịch sử bài mới được lưu theo tài khoản trên trình duyệt này.": [
+    "設定、ノート、学習履歴はこのブラウザーにアカウントごとに保存されます。",
+    "Settings, notes and practice history are stored per account in this browser."
+  ],
+  "Hôm nay bạn muốn hỏi gì?": [
+    "今日は何を聞きたいですか？",
+    "What would you like to ask today?"
+  ],
+  "Cách báo trễ tiến độ bằng kính ngữ": [
+    "進捗の遅れを敬語で伝える方法",
+    "How to report a delay politely"
+  ],
+  "Chưa có câu trả lời.": [
+    "回答がありません。",
+    "No answer yet."
+  ],
+  "Chưa kết nối được trợ lý. Bạn có thể dùng mục Phân tích câu trên thiết bị.": [
+    "接続できません。端末の文の分析機能をご利用ください。",
+    "Assistant unavailable. You can analyze sentences on this device."
+  ],
+  "Đặt câu hỏi bằng tiếng Việt hoặc tiếng Nhật": [
+    "ベトナム語または日本語で質問してください",
+    "Ask in Vietnamese or Japanese"
+  ],
+  "Câu hỏi sẽ được gửi đến Gemini. Tránh nhập dữ liệu cá nhân và thông tin dự án mật.": [
+    "質問はGeminiに送信されます。個人情報や機密情報は入力しないでください。",
+    "Your question goes to Gemini. Avoid personal or confidential project data."
+  ],
+  "Đang phân tích…": [
+    "分析中…",
+    "Analyzing…"
+  ],
+  "Top 20 · Tổng XP": [
+    "上位20名 · 合計XP",
+    "Top 20 · Total XP"
+  ],
+  "Đấu trí →": [
+    "対戦 →",
+    "Battle →"
+  ],
+  "Không tải được bảng xếp hạng.": [
+    "ランキングを読み込めません。",
+    "Could not load the leaderboard."
+  ],
+  "Chưa có điểm.": [
+    "まだ得点がありません。",
+    "No scores yet."
+  ],
+  "· Bạn": [
+    "· あなた",
+    "· You"
+  ],
+  "ngày": [
+    "日",
+    "days"
+  ],
+  "Đã mất kết nối phòng đấu.": [
+    "対戦ルームとの接続が切れました。",
+    "Connection to the match lost."
+  ],
+  "Chưa kết nối được phòng đấu.": [
+    "対戦ルームに接続できません。",
+    "Could not join the match."
+  ],
+  "Đối kháng từ vựng": [
+    "単語対戦",
+    "Vocabulary battle"
+  ],
+  "5 câu · 10 giây mỗi câu. Trả lời đúng càng sớm càng nhiều điểm. Sau 10 giây chờ, máy sẽ vào đấu nếu chưa có đối thủ.": [
+    "全5問、各10秒です。速く正解するほど高得点です。10秒間相手が見つからない場合はコンピューターと対戦します。",
+    "Five questions, ten seconds each. Faster correct answers earn more points. After ten seconds without a match you’ll play a bot."
+  ],
+  "Tìm đối thủ": [
+    "相手を探す",
+    "Find opponent"
+  ],
+  "Đấu với máy": [
+    "コンピューターと対戦",
+    "Play a bot"
+  ],
+  "Đang chờ người cùng cấp…": [
+    "同じレベルの相手を待っています…",
+    "Waiting for a player at your level…"
+  ],
+  "Bạn": [
+    "あなた",
+    "You"
+  ],
+  "Máy": [
+    "コンピューター",
+    "Bot"
+  ],
+  "Đối thủ": [
+    "対戦相手",
+    "Opponent"
+  ],
+  "Sẵn sàng…": [
+    "準備中…",
+    "Get ready…"
+  ],
+  "giây": [
+    "秒",
+    "seconds"
+  ],
+  "Chưa ghi nhận câu trả lời.": [
+    "未回答",
+    "No response recorded."
+  ],
+  "Hòa": [
+    "引き分け",
+    "Draw"
+  ],
+  "Bạn thắng!": [
+    "あなたの勝ち！",
+    "You win!"
+  ],
+  "Đối thủ thắng": [
+    "相手の勝ち",
+    "Opponent wins"
+  ],
+  "Rời trận": [
+    "退出",
+    "Leave match"
+  ],
+  "Chơi tiếp": [
+    "もう一度",
+    "Play again"
+  ],
+  "Xác thực": [
+    "本人かどうかを確認すること",
+    "Authentication"
+  ],
+  "Quyền truy cập": [
+    "利用できる範囲",
+    "Access rights"
+  ],
+  "Xác định yêu cầu": [
+    "要件を明確にすること",
+    "Requirements definition"
+  ],
+  "Thiết kế chi tiết": [
+    "詳細設計",
+    "Detailed design"
+  ],
+  "Lập trình hiện thực chức năng": [
+    "実装",
+    "Implementation"
+  ],
+  "Thiết lập dự phòng hệ thống": [
+    "冗長化",
+    "System redundancy"
+  ],
+  "Tổng quan": [
+    "概要",
+    "Overview"
+  ],
+  "Đăng nhập": [
+    "ログイン",
+    "Sign in"
+  ],
+  "Thẻ mẫu": [
+    "サンプルカード",
+    "Sample card"
+  ],
+  "Thẻ trước": [
+    "前のカード",
+    "Previous card"
+  ],
+  "Lật thẻ": [
+    "カードを裏返す",
+    "Flip card"
+  ],
+  "Thẻ sau": [
+    "次のカード",
+    "Next card"
+  ],
+  "Mở bộ Flashcards": [
+    "単語カードを開く",
+    "Open flashcards",
+    "Mở bộ thẻ từ"
+  ],
+  "Đăng nhập để ôn cả bộ": [
+    "ログインしてすべて復習",
+    "Sign in to review all"
+  ],
+  "BrSEgo | Học tiếng Nhật mỗi ngày": [
+    "BrSEgo ・ 毎日日本語",
+    "BrSEgo ・ Japanese every day"
+  ],
+  "CHUYẾN TÀU TIẾNG NHẬT / N5 — N1": [
+    "日本語の旅 / N5 — N1",
+    "THE JAPANESE LINE / N5 — N1"
+  ],
+  "Tiếng Nhật": [
+    "日本語を",
+    "Japanese"
+  ],
+  "mỗi ngày": [
+    "毎日",
+    "every day"
+  ],
+  "Luyện nói, ôn từ vựng và đọc tài liệu tiếng Nhật cho BrSE.": [
+    "会話、単語、BrSE向けの日本語資料を練習しましょう。",
+    "Practice speaking, vocabulary and technical reading for BrSE."
+  ],
+  "Học theo cấp độ": [
+    "レベル別学習",
+    "Learn by level"
+  ],
+  "Từ N5 đến N1": [
+    "N5からN1まで",
+    "From N5 to N1"
+  ],
+  "Kho từ vựng": [
+    "単語帳",
+    "Vocabulary library"
+  ],
+  "Tra cứu từ và cách đọc": [
+    "単語と読み方を検索",
+    "Look up words and readings"
+  ],
+  "Quiz ôn tập": [
+    "復習クイズ",
+    "Review quiz",
+    "Trắc nghiệm ôn tập"
+  ],
+  "Ôn 10 câu đến hạn": [
+    "復習する10問",
+    "10 questions due"
+  ],
+  "Kiểm tra nhanh": [
+    "ミニクイズ",
+    "Quick quiz"
+  ],
+  "Trả lời 5 câu để tích XP": [
+    "5問に答えてXPを獲得",
+    "Answer 5 questions for XP"
+  ],
+  "Học qua tài liệu dự án": [
+    "プロジェクト資料で学ぶ",
+    "Learn from project documents"
+  ],
+  "Luyện nói mỗi ngày từ N5 đến N1": [
+    "N5からN1まで毎日会話練習",
+    "Daily speaking practice from N5 to N1"
+  ],
+  "Luyện nói ngay": [
+    "今すぐ話す",
+    "Start speaking"
+  ],
+  "Học cùng tài khoản": [
+    "アカウントで学習",
+    "Study with an account"
+  ],
+  "Tiến độ học tập →": [
+    "学習状況 →",
+    "Study progress →"
+  ],
+  "Khám phá Kage ↗": [
+    "ホーム ↗",
+    "Home ↗"
+  ],
+  "Mở menu học tập": [
+    "学習メニューを開く",
+    "Open study menu"
+  ],
+  "Menu học tập": [
+    "学習メニュー",
+    "Study menu"
+  ],
+  "Đóng menu": [
+    "メニューを閉じる",
+    "Close menu"
+  ],
+  "Cài đặt tài khoản": [
+    "アカウント設定",
+    "Account settings"
+  ],
+  "Đăng xuất": [
+    "ログアウト",
+    "Sign out"
+  ],
+  "Điều hướng học tập": [
+    "学習ナビゲーション",
+    "Study navigation"
+  ],
+  "Đăng nhập thất bại. Vui lòng kiểm tra lại email/mật khẩu.": [
+    "ログインできません。メールアドレスとパスワードをご確認ください。",
+    "Sign-in failed. Check your email and password."
+  ],
+  "Chào mừng trở lại!": [
+    "おかえりなさい！",
+    "Welcome back!"
+  ],
+  "Đăng nhập để học Flashcards và lưu tiến độ.": [
+    "ログインして単語カードを学習し、進捗を保存しましょう。",
+    "Sign in to study flashcards and save your progress.",
+    "Đăng nhập để học thẻ từ và lưu tiến độ."
+  ],
+  "Đăng nhập để tiếp tục học.": [
+    "ログインして学習を続けましょう。",
+    "Sign in to keep learning."
+  ],
+  "Nhập email của bạn...": [
+    "メールアドレスを入力",
+    "Enter your email…"
+  ],
+  "Mật khẩu": [
+    "パスワード",
+    "Password"
+  ],
+  "Nhập mật khẩu...": [
+    "パスワードを入力",
+    "Enter password…"
+  ],
+  "Đang xử lý...": [
+    "処理中…",
+    "Working…"
+  ],
+  "Chưa có tài khoản?": [
+    "アカウントをお持ちでない方",
+    "No account yet?"
+  ],
+  "Đăng ký ngay": [
+    "新規登録",
+    "Sign up now"
+  ],
+  "Đăng ký thất bại. Vui lòng kiểm tra lại thông tin.": [
+    "登録できません。入力内容をご確認ください。",
+    "Sign-up failed. Check your details."
+  ],
+  "Tạo tài khoản mới": [
+    "アカウント作成",
+    "Create an account"
+  ],
+  "Bắt đầu chinh phục vị trí BrSE ngay hôm nay.": [
+    "今日からブリッジSEを目指しましょう。",
+    "Start working toward a BrSE role today."
+  ],
+  "Họ tên": [
+    "氏名",
+    "Full name"
+  ],
+  "Tên hiển thị của bạn...": [
+    "表示名を入力",
+    "Your display name…"
+  ],
+  "Nhập email...": [
+    "メールアドレスを入力",
+    "Enter email…"
+  ],
+  "Tạo mật khẩu an toàn...": [
+    "安全なパスワードを設定",
+    "Create a secure password…"
+  ],
+  "Đăng ký": [
+    "登録",
+    "Sign up"
+  ],
+  "Đã có tài khoản?": [
+    "すでにアカウントをお持ちの方",
+    "Already have an account?"
+  ],
+  "Đăng nhập ngay": [
+    "ログインする",
+    "Sign in now"
+  ],
+  "Đang chuẩn bị bộ bài ôn tập từ thuật toán SM-2...": [
+    "SM-2で復習カードを準備中…",
+    "Preparing your review deck with SM-2…"
+  ],
+  "Bạn đã hoàn thành mục tiêu!": [
+    "目標を達成しました！",
+    "Goal achieved!"
+  ],
+  "Không có từ vựng nào cần ôn tập hôm nay. Hãy học thêm từ mới hoặc quay lại vào ngày mai nhé.": [
+    "今日復習する単語はありません。新しい単語を学ぶか、明日また来てください。",
+    "No words due today. Learn new words or come back tomorrow."
+  ],
+  "Học thêm từ mới": [
+    "新しい単語を学ぶ",
+    "Learn new words"
+  ],
+  "Hoàn thành Ôn tập!": [
+    "復習完了！",
+    "Review complete!"
+  ],
+  "Trí nhớ của bạn vừa được củng cố bằng thuật toán SM-2.": [
+    "SM-2で記憶を定着させました。",
+    "You’ve strengthened your memory with SM-2."
+  ],
+  "Từ chính xác": [
+    "正解数",
+    "Correct words"
+  ],
+  "Độ chính xác": [
+    "正答率",
+    "Accuracy"
+  ],
+  "Đang đồng bộ dữ liệu não bộ...": [
+    "進捗を同期中…",
+    "Syncing progress…"
+  ],
+  "Quay lại Dashboard": [
+    "ホームへ戻る",
+    "Back to dashboard",
+    "Quay lại tổng quan"
+  ],
+  "BrSE Training - Đọc Spec": [
+    "BrSE研修・仕様書読解",
+    "BrSE training · Read specs",
+    "Luyện đọc đặc tả dự án"
+  ],
+  "Luyện kỹ năng đọc hiểu tài liệu đặc tả (Spec) trong môi trường IT Nhật Bản.": [
+    "日本のIT現場で使う仕様書を読む練習です。",
+    "Practice reading technical specifications in a Japanese IT workplace.",
+    "Luyện đọc hiểu tài liệu đặc tả trong các dự án công nghệ ở Nhật Bản."
+  ],
+  "Bắt đầu đọc": [
+    "読み始める",
+    "Start reading"
+  ],
+  "Bài đọc mẫu · Đặc tả đăng nhập": [
+    "サンプル・ログイン仕様",
+    "Example · Login specification"
+  ],
+  "Khi nào tài khoản bị khóa và trong bao lâu?": [
+    "アカウントはいつ、何分間ロックされますか？",
+    "When is the account locked, and for how long?"
+  ],
+  "Nhập sai mật khẩu 5 lần liên tiếp sẽ khóa tài khoản 15 phút. Trong thời gian này, nhập đúng mật khẩu vẫn không đăng nhập được.": [
+    "5回連続で間違えると15分間ロックされます。その間は正しいパスワードでもログインできません。",
+    "Five consecutive failed attempts lock the account for 15 minutes, even with a correct password."
+  ],
+  "Sai 4 lần, đăng nhập thành công rồi sai thêm 1 lần. Tài khoản có bị khóa?": [
+    "4回失敗してログインに成功し、その後1回間違えました。ロックされますか？",
+    "Four failures, a successful login, then one more failure. Is the account locked?"
+  ],
+  "Không. Đăng nhập thành công đặt lại bộ đếm. Sau lần sai cuối, bộ đếm bằng 1.": [
+    "いいえ。成功時にリセットされるため、失敗回数は1回です。",
+    "No. A successful login resets the count, so only one failure remains."
+  ],
+  "Điểm nào cần hỏi lại khách hàng?": [
+    "顧客に確認すべき点は？",
+    "What should we clarify with the client?"
+  ],
+  "Khi hết thời gian khóa, hệ thống có đặt lại số lần sai không? Đặc tả chỉ xác nhận trường hợp đăng nhập thành công.": [
+    "ロック解除時にも失敗回数がリセットされるかを確認します。仕様にはログイン成功時しか書かれていません。",
+    "Does the count reset when the lock expires? The spec only confirms a reset on successful login."
+  ],
+  "Luyện xác nhận yêu cầu dự án →": [
+    "要件確認の練習 →",
+    "Practice clarifying requirements →"
+  ],
+  "Module đào tạo kỹ năng Bridge System Engineer (đọc Spec IT, dịch tài liệu kỹ thuật) đang được xây dựng. Vui lòng quay lại sau khi hoàn thiện phần backend Database.": [
+    "研修を準備中です。",
+    "Training is under development.",
+    "Phần luyện đọc đặc tả và dịch tài liệu kỹ thuật đang được xây dựng. Vui lòng quay lại sau."
+  ],
+  "Về Dashboard": [
+    "ホームへ",
+    "Dashboard",
+    "Về tổng quan"
+  ],
+  "Tất cả": [
+    "すべて",
+    "All"
+  ],
+  "Dự phòng hệ thống": [
+    "冗長化",
+    "System redundancy"
+  ],
+  "Định nghĩa yêu cầu": [
+    "要件定義",
+    "Requirements definition"
+  ],
+  "Quyền hạn": [
+    "権限",
+    "Permissions"
+  ],
+  "Triển khai code": [
+    "デプロイ",
+    "Deployment"
+  ],
+  "Không tìm thấy từ vựng nào.": [
+    "単語が見つかりません。",
+    "No matching words."
+  ],
+  "Kaiwa 15m – Luyện nói tiếng Nhật": [
+    "会話15分・日本語会話練習",
+    "Kaiwa 15m – Japanese speaking practice"
+  ],
+  "Nhấn Space để lật thẻ": [
+    "スペースキーで裏返す",
+    "Press Space to flip"
+  ],
+  "Trình duyệt của bạn không hỗ trợ phát âm thanh.": [
+    "音声再生に対応していません。",
+    "Audio playback is not supported."
+  ],
+  "Nghe phát âm": [
+    "発音を聞く",
+    "Hear pronunciation"
+  ],
+  "Lưu vào sổ tay": [
+    "ノートに保存",
+    "Save to notebook"
+  ],
+  "Lưu Flashcard": [
+    "カードに保存",
+    "Save flashcard",
+    "Lưu thẻ từ"
+  ],
+  "Không tìm thấy tài liệu.": [
+    "資料が見つかりません。",
+    "Document not found."
+  ],
+  "Chia đôi màn hình": [
+    "分割表示",
+    "Split view"
+  ],
+  "Hỏi AI": [
+    "AIに質問",
+    "Ask AI"
+  ],
+  "Tiếng Nhật (Bản gốc)": [
+    "日本語（原文）",
+    "Japanese (original)"
+  ],
+  "Tiếng Việt (Bản dịch)": [
+    "ベトナム語（翻訳）",
+    "Vietnamese (translation)"
+  ],
+  "Đã lưu vào Flashcard!": [
+    "カードに保存しました",
+    "Saved to flashcards",
+    "Đã lưu vào thẻ từ!"
+  ],
+  "Dịch & Giải thích": [
+    "翻訳と解説",
+    "Translate & explain"
+  ],
+  "Đang phân tích ngữ cảnh Spec...": [
+    "仕様書の文脈を分析中…",
+    "Analyzing spec context…",
+    "Đang phân tích ngữ cảnh tài liệu…"
+  ],
+  "Nghĩa VN:": [
+    "ベトナム語訳：",
+    "Vietnamese:"
+  ],
+  "Nghĩa EN:": [
+    "英訳：",
+    "English:"
+  ],
+  "Loại từ:": [
+    "品詞：",
+    "Part of speech:"
+  ],
+  "Giải thích ngữ cảnh IT": [
+    "IT分野での意味",
+    "IT context"
+  ],
+  "Ví dụ thực tế": [
+    "使用例",
+    "Example"
+  ],
+  "Xin chào, tôi là AI Assistant!": [
+    "こんにちは。AIアシスタントです！",
+    "Hello, I’m your AI assistant!",
+    "Xin chào, mình là trợ lý học tập!"
+  ],
+  "Hãy": [
+    "まず",
+    "Please"
+  ],
+  "bôi đen (highlight)": [
+    "選択してください：",
+    "highlight",
+    "bôi đen"
+  ],
+  "bất kỳ từ vựng hoặc đoạn văn bản tiếng Nhật nào bên phần tài liệu gốc.": [
+    "原文の日本語の単語や文章を選択します。",
+    "any Japanese word or passage in the original document."
+  ],
+  "Sau đó chọn": [
+    "次に",
+    "Then choose"
+  ],
+  "\"Dịch & Giải thích\"": [
+    "「翻訳と解説」",
+    "“Translate & explain”"
+  ],
+  "để tôi phân tích ngữ pháp và giải thích ngữ cảnh IT cho bạn nhé!": [
+    "を選ぶと文法やITの文脈を説明します。",
+    "to see the grammar and IT context."
+  ],
+  "Hoàn thành xuất sắc! 🎉": [
+    "よくできました！ 🎉",
+    "Great job! 🎉"
+  ],
+  "Bạn đã ôn tập xong": [
+    "今日の復習は",
+    "You reviewed"
+  ],
+  "từ vựng hôm nay. Lửa Streak đã cháy!": [
+    "語です。連続学習達成！",
+    "words today. Your streak is active!",
+    "từ hôm nay. Hãy giữ chuỗi ngày học nhé!"
+  ],
+  "Quay về Dashboard": [
+    "ホームへ戻る",
+    "Back to dashboard",
+    "Quay về tổng quan"
+  ],
+  "Chưa có thẻ IT": [
+    "ITカードがありません",
+    "No IT cards yet"
+  ],
+  "Chọn từ IT để thêm vào sổ tay →": [
+    "IT用語をノートに追加 →",
+    "Add IT vocabulary to your notebook →"
+  ],
+  "Mở thẻ cá nhân →": [
+    "マイカードを開く →",
+    "Open my cards →"
+  ],
+  "Thẻ": [
+    "カード",
+    "Card"
+  ],
+  "Khó (1)": [
+    "難しい (1)",
+    "Hard (1)"
+  ],
+  "Nhớ (2)": [
+    "覚えた (2)",
+    "Remembered (2)"
+  ],
+  "Dễ (3)": [
+    "簡単 (3)",
+    "Easy (3)"
+  ],
+  "Chưa có câu hỏi trắc nghiệm nào trong hệ thống!": [
+    "クイズはまだありません。",
+    "No quiz questions available yet."
+  ],
+  "Kết quả:": [
+    "結果：",
+    "Results:"
+  ],
+  "Bạn đã nhận được": [
+    "獲得：",
+    "You earned"
+  ],
+  "Thi Lại": [
+    "再挑戦",
+    "Try again"
+  ],
+  "Câu Tiếp Theo": [
+    "次の問題",
+    "Next question"
+  ],
+  "Hoàn Thành": [
+    "完了",
+    "Finish"
+  ],
+  "Dashboard": [
+    "ホーム",
+    "Dashboard",
+    "Tổng quan"
+  ],
+  "Shadowing": [
+    "シャドーイング",
+    "Shadowing",
+    "Nghe và nhại lại"
+  ],
+  "Flashcards IT": [
+    "IT単語カード",
+    "IT flashcards",
+    "Thẻ từ công nghệ"
+  ],
+  "Kaiwa 15m": [
+    "会話15分",
+    "Kaiwa 15m"
+  ],
+  "Tra Kanji": [
+    "漢字検索",
+    "Kanji search"
+  ],
+  "Email": [
+    "メールアドレス",
+    "Email",
+    "Thư điện tử"
+  ],
+  "Ngôn ngữ": [
+    "言語",
+    "Language"
+  ],
+  "Trang chủ ↗": [
+    "ホーム ↗",
+    "Home ↗"
+  ],
+  "Open user menu": [
+    "ユーザーメニューを開く",
+    "Open user menu",
+    "Mở trình đơn tài khoản"
+  ],
+  "Nghe": [
+    "聞く",
+    "Listen"
+  ],
+  "Quiz": [
+    "クイズ",
+    "Quiz",
+    "Trắc nghiệm"
+  ],
+  "Furigana": [
+    "ふりがな",
+    "Furigana"
+  ],
+  "Hiragana": [
+    "ひらがな",
+    "Hiragana"
+  ],
+  "Katakana": [
+    "カタカナ",
+    "Katakana"
+  ],
+  "Mincho": [
+    "明朝体",
+    "Mincho"
+  ],
+  "Gothic": [
+    "ゴシック体",
+    "Gothic"
+  ],
+  "Giao diện và ngôn ngữ áp dụng cho toàn bộ trang web trên trình duyệt này.": [
+    "外観と言語はこのブラウザーのサイト全体に適用されます。",
+    "Appearance and language apply to the entire site in this browser."
+  ],
+  "Trình độ": [
+    "レベル",
+    "Level"
+  ],
+  "Chọn đáp án": [
+    "答えを選ぶ",
+    "Choose an answer"
+  ],
+  "Học": [
+    "学ぶ",
+    "Learn"
+  ],
+  "Danh mục": [
+    "カテゴリー",
+    "Categories"
+  ],
+  "User": [
+    "ユーザー",
+    "User",
+    "Người dùng"
+  ],
+  "BrSE Training": [
+    "BrSE研修",
+    "BrSE training",
+    "Đào tạo BrSE"
+  ],
+  "Bắt đầu học": [
+    "学習開始",
+    "Start studying"
+  ],
+  "Đọc": [
+    "読む",
+    "Read"
+  ],
+  "Tìm kiếm": [
+    "検索",
+    "Search"
+  ],
+  "Nhập": [
+    "入力",
+    "Enter"
+  ],
+  "Luyện nói": [
+    "会話練習",
+    "Speaking"
+  ],
+  "Dashboard ·": [
+    "ホーム ·",
+    "Dashboard ·",
+    "Tổng quan ·"
+  ],
+  "Mưa": [
+    "空から降る水",
+    "Rain"
+  ],
+  "Kẹo": [
+    "甘いお菓子",
+    "Candy"
+  ],
+  "Cầu": [
+    "川などを渡るための構造物",
+    "Bridge"
+  ],
+  "Đũa": [
+    "食事に使う二本の棒",
+    "Chopsticks"
+  ],
+  "Nhà ga": [
+    "駅",
+    "Train station"
+  ],
+  "Nước": [
+    "飲み物になる透明な液体",
+    "Water"
+  ],
+  "Núi": [
+    "周りより高くなった地形",
+    "Mountain"
+  ],
+  "Trường học": [
+    "学校",
+    "School"
+  ],
+  "Tàu điện": [
+    "電気で走る列車",
+    "Electric train"
+  ],
+  "Mèo": [
+    "ニャーと鳴く動物",
+    "Cat"
+  ],
+  "Dự định": [
+    "これからの計画",
+    "Plans"
+  ],
+  "Kinh nghiệm": [
+    "実際に体験したこと",
+    "Experience"
+  ],
+  "Chuẩn bị": [
+    "前もって用意すること",
+    "Preparation"
+  ],
+  "Liên lạc": [
+    "情報を伝えること",
+    "Contact"
+  ],
+  "Lời hẹn": [
+    "互いに決めたこと",
+    "Promise"
+  ],
+  "Cuộc họp": [
+    "話し合いの場",
+    "Meeting"
+  ],
+  "Sinh hoạt": [
+    "日々の暮らし",
+    "Daily life"
+  ],
+  "Khởi hành": [
+    "目的地へ向けて出ること",
+    "Departure"
+  ],
+  "Xác nhận": [
+    "確かめること",
+    "Confirmation"
+  ],
+  "Trao đổi, bàn bạc": [
+    "人に意見を求めること",
+    "Consultation"
+  ],
+  "Thay đổi": [
+    "内容を変えること",
+    "Change"
+  ],
+  "Nguyên nhân": [
+    "出来事を引き起こしたもの",
+    "Cause"
+  ],
+  "Kết quả": [
+    "ある行動で生じたこと",
+    "Result"
+  ],
+  "Nỗ lực": [
+    "目標に向けて力を尽くすこと",
+    "Effort"
+  ],
+  "Cần thiết": [
+    "なくてはならないこと",
+    "Necessary"
+  ],
+  "Thói quen": [
+    "繰り返すうちに身についた行動",
+    "Habit"
+  ],
+  "Đề xuất": [
+    "考えを出すこと",
+    "Proposal"
+  ],
+  "Cải thiện": [
+    "より良くすること",
+    "Improvement"
+  ],
+  "Phán đoán": [
+    "考えて決めること",
+    "Judgment"
+  ],
+  "Ảnh hưởng": [
+    "他に与える作用",
+    "Influence"
+  ],
+  "Đối tượng": [
+    "働きかけを受けるもの",
+    "Subject"
+  ],
+  "Đánh giá": [
+    "価値を見定めること",
+    "Evaluation"
+  ],
+  "Biện pháp": [
+    "問題に備える方法",
+    "Countermeasure"
+  ],
+  "Trách nhiệm": [
+    "果たすべき務め",
+    "Responsibility"
+  ],
+  "Thỏa hiệp": [
+    "互いに譲り合うこと",
+    "Compromise"
+  ],
+  "Lo ngại": [
+    "心配していること",
+    "Concern"
+  ],
+  "Nắm rõ": [
+    "状況をよく理解すること",
+    "Grasp of the situation"
+  ],
+  "Căn cứ": [
+    "判断のよりどころ",
+    "Evidence"
+  ],
+  "Biện pháp xử lý": [
+    "必要な対応",
+    "Action taken"
+  ],
+  "Thực hiện nhiệm vụ": [
+    "任務をやり遂げること",
+    "Carrying out a task"
+  ],
+  "Đồng thuận": [
+    "意見が一致すること",
+    "Agreement"
+  ],
+  "Chấn chỉnh": [
+    "誤りを正すこと",
+    "Correction"
+  ],
+  "Là… (lịch sự)": [
+    "丁寧に断定する",
+    "Polite statement"
+  ],
+  "Mời ai cùng làm": [
+    "一緒に何かをするよう誘う",
+    "Invite someone to join you"
+  ],
+  "Muốn làm gì": [
+    "願望を表す",
+    "Want to do something"
+  ],
+  "Đã từng": [
+    "経験を表す",
+    "Have done something before"
+  ],
+  "Vừa làm vừa…": [
+    "二つの動作を同時に行う",
+    "While doing something else"
+  ],
+  "Làm sẵn để chuẩn bị": [
+    "前もって準備する",
+    "Do in advance"
+  ],
+  "Cố duy trì thói quen": [
+    "習慣にするよう努める",
+    "Make a habit of"
+  ],
+  "Nhờ vào": [
+    "良い結果の理由を示す",
+    "Thanks to"
+  ],
+  "Không hẳn là": [
+    "部分的に否定する",
+    "Not necessarily"
+  ],
+  "Bất kể": [
+    "条件に左右されない",
+    "Regardless of"
+  ],
+  "Tùy theo": [
+    "状況に合わせる",
+    "Depending on"
+  ],
+  "Buộc phải": [
+    "ほかに選択肢がない",
+    "Have no choice but to"
+  ],
+  "Bị buộc phải": [
+    "やむを得ず行う",
+    "Be forced to"
+  ],
+  "Chính là": [
+    "まさにそれである",
+    "Nothing other than"
+  ],
+  "Mở đầu cho chuỗi sự kiện": [
+    "一連の出来事の始まり",
+    "Starting with the first in a series"
+  ],
+  "Đánh dấu chủ đề": [
+    "話題を示す",
+    "Topic marker"
+  ],
+  "Đánh dấu chủ ngữ": [
+    "主語を示す",
+    "Subject marker"
+  ],
+  "Đánh dấu tân ngữ": [
+    "目的語を示す",
+    "Object marker"
+  ],
+  "Mốc thời gian hoặc đích": [
+    "時点・到着点",
+    "Time or destination"
+  ],
+  "Nơi diễn ra hành động hoặc phương tiện": [
+    "動作の場所・手段",
+    "Place or means of an action"
+  ],
+  "Sở hữu hoặc bổ nghĩa": [
+    "所有・修飾",
+    "Possession or modification"
+  ],
+  "Chỉ hướng": [
+    "方向",
+    "Direction"
+  ],
+  "Cùng với": [
+    "一緒に",
+    "Together with"
+  ],
+  "Từ": [
+    "起点",
+    "From"
+  ],
+  "Đến": [
+    "終点",
+    "Until"
+  ],
+  "Đọc là わ": [
+    "「わ」と読む",
+    "Pronounced わ"
+  ],
+  "Sau danh từ": [
+    "名詞の後",
+    "After a noun"
+  ],
+  "Đọc là お": [
+    "「お」と読む",
+    "Pronounced お"
+  ],
+  "Thời điểm, đích đến": [
+    "時点・目的地の後",
+    "After a time or destination"
+  ],
+  "Sau nơi chốn, phương tiện": [
+    "場所・手段の後",
+    "After a place or means"
+  ],
+  "Giữa hai danh từ": [
+    "名詞と名詞の間",
+    "Between nouns"
+  ],
+  "Đọc là え": [
+    "「え」と読む",
+    "Pronounced え"
+  ],
+  "Sau mốc bắt đầu": [
+    "起点の後",
+    "After the start point"
+  ],
+  "Sau mốc kết thúc": [
+    "終点の後",
+    "After the end point"
+  ],
+  "Tài liệu đặc tả": [
+    "仕様をまとめた文書",
+    "Specification document"
+  ],
+  "Triển khai mã": [
+    "機能をコードにすること",
+    "Implementation"
+  ],
+  "Sự cố": [
+    "システムの不具合",
+    "Incident"
+  ],
+  "Các bước tái hiện": [
+    "不具合を再現する手順",
+    "Steps to reproduce"
+  ],
+  "Ước tính": [
+    "費用や工数の予測",
+    "Estimate"
+  ],
+  "Hạn giao hàng": [
+    "納品の期限",
+    "Delivery deadline"
+  ],
+  "Phê duyệt": [
+    "内容を認めること",
+    "Approval"
+  ],
+  "Đối tác kinh doanh": [
+    "取引をする相手",
+    "Business partner"
+  ],
+  "Hóa đơn yêu cầu thanh toán": [
+    "支払いを求める書類",
+    "Invoice"
+  ],
+  "Đi công tác": [
+    "仕事で遠方へ行くこと",
+    "Business trip"
+  ],
+  "Người phụ trách": [
+    "その仕事を受け持つ人",
+    "Person in charge"
+  ],
+  "Biên bản họp": [
+    "会議の記録",
+    "Meeting minutes"
+  ],
+  "Khẩn cấp": [
+    "大急ぎで",
+    "Urgent"
+  ],
+  "Đề nghị lịch sự": [
+    "丁寧に依頼する",
+    "Polite request"
+  ],
+  "Khiêm nhường khi nói về việc mình làm": [
+    "自分の行為を謙虚に述べる",
+    "Humbly describe your own action"
+  ],
+  "Nói (tôn kính)": [
+    "言うの尊敬語",
+    "Say (honorific)"
+  ],
+  "Xem (khiêm nhường)": [
+    "見るの謙譲語",
+    "Look at (humble)"
+  ],
+  "Gọi món": [
+    "注文",
+    "Ordering food"
+  ],
+  "Bạn đã chọn món chưa?": [
+    "ご注文はお決まりですか。",
+    "Have you decided what to order?"
+  ],
+  "Cho tôi một phần cà ri.": [
+    "カレーを一つお願いします。",
+    "One curry, please."
+  ],
+  "Hỏi đường": [
+    "道案内",
+    "Asking directions"
+  ],
+  "Bạn đi đâu vậy?": [
+    "どちらまでですか。",
+    "Where are you going?"
+  ],
+  "Tôi muốn tới ga Kyoto.": [
+    "京都駅まで行きたいんですが。",
+    "I’d like to go to Kyoto Station."
+  ],
+  "Hẹn bạn": [
+    "友人を誘う",
+    "Making plans"
+  ],
+  "Mai đi xem phim nhé?": [
+    "明日、映画を見に行かない？",
+    "Want to see a movie tomorrow?"
+  ],
+  "Hay đấy. Mấy giờ gặp nhau?": [
+    "いいね。何時に会おうか。",
+    "Sounds good. When shall we meet?"
+  ],
+  "Xác nhận yêu cầu": [
+    "要件の確認",
+    "Clarifying requirements"
+  ],
+  "Trường này có bắt buộc không?": [
+    "この項目は必須ですか。",
+    "Is this field required?"
+  ],
+  "Có. Nếu để trống sẽ hiển thị lỗi.": [
+    "はい、空欄の場合はエラーを表示します。",
+    "Yes. Leaving it blank will show an error."
+  ],
+  "Xử lý sự cố": [
+    "障害対応",
+    "Incident response"
+  ],
+  "Đã rõ nguyên nhân sự cố chưa?": [
+    "障害の原因は分かりましたか。",
+    "Have you identified the cause?"
+  ],
+  "Chúng tôi đang điều tra và sẽ báo tiến độ trước 3 giờ.": [
+    "現在調査中です。三時までに進捗をご報告します。",
+    "We’re investigating and will give an update by three."
+  ],
+  "Thương lượng tiến độ": [
+    "納期の相談",
+    "Negotiating a deadline"
+  ],
+  "Có thể xử lý trong tuần này không?": [
+    "今週中に対応できますか。",
+    "Could this be done this week?"
+  ],
+  "Dự kiến hoàn tất kiểm thử trước thứ Sáu.": [
+    "金曜日までにテストを完了する予定です。",
+    "We expect to finish testing by Friday."
+  ],
+  "Gặp nhau ở ga lúc 9 giờ nhé. Tôi mang một chiếc túi màu xanh.": [
+    "駅で9時に待ち合わせます。青いかばんを持っていきます。",
+    "Let’s meet at the station at nine. I’ll carry a blue bag."
+  ],
+  "Hẹn gặp ở đâu?": [
+    "どこで会いますか？",
+    "Where will they meet?"
+  ],
+  "Công viên": [
+    "公園",
+    "Park"
+  ],
+  "Có vẻ thứ Bảy sẽ mưa nên chúng tôi quyết định đi công viên vào Chủ nhật.": [
+    "土曜日は雨の予報なので、日曜日に公園へ行きます。",
+    "Rain is forecast for Saturday, so we decided to visit the park on Sunday."
+  ],
+  "Khi nào đi công viên?": [
+    "いつ公園に行きますか？",
+    "When will they go to the park?"
+  ],
+  "Chủ nhật": [
+    "日曜日",
+    "Sunday"
+  ],
+  "Thứ Bảy": [
+    "土曜日",
+    "Saturday"
+  ],
+  "Thứ Sáu": [
+    "金曜日",
+    "Friday"
+  ],
+  "Cuộc họp dự kiến lúc 3 giờ nhưng sẽ lùi một tiếng.": [
+    "3時の会議は1時間遅れます。",
+    "The meeting was set for three, but will start an hour later."
+  ],
+  "Mấy giờ bắt đầu họp?": [
+    "会議は何時からですか？",
+    "What time does the meeting start?"
+  ],
+  "4 giờ": [
+    "4時",
+    "4 o’clock"
+  ],
+  "2 giờ": [
+    "2時",
+    "2 o’clock"
+  ],
+  "3 giờ": [
+    "3時",
+    "3 o’clock"
+  ],
+  "Nếu muốn trả hàng, hãy mang theo biên lai trong vòng một tuần từ ngày mua.": [
+    "返品には購入から1週間以内にレシートが必要です。",
+    "To return an item, bring the receipt within a week of purchase."
+  ],
+  "Cần mang theo gì?": [
+    "何を持っていきますか？",
+    "What should you bring?"
+  ],
+  "Biên lai": [
+    "レシート",
+    "Receipt"
+  ],
+  "Hộ chiếu": [
+    "パスポート",
+    "Passport"
+  ],
+  "Thẻ hội viên": [
+    "会員証",
+    "Membership card"
+  ],
+  "Nhu cầu tăng đột biến buộc chúng tôi phải xem xét lại kế hoạch ban đầu.": [
+    "需要の急増により当初の計画を見直すことになりました。",
+    "A sudden surge in demand forced us to reconsider the original plan."
+  ],
+  "Vì sao phải xem lại kế hoạch?": [
+    "なぜ計画を見直しますか？",
+    "Why review the plan?"
+  ],
+  "Nhu cầu tăng mạnh": [
+    "需要の急増",
+    "Surge in demand"
+  ],
+  "Thiếu nhân sự": [
+    "人手不足",
+    "Staff shortage"
+  ],
+  "Chi phí giảm": [
+    "コストの減少",
+    "Lower costs"
+  ],
+  "Hạn giao": [
+    "納期",
+    "Delivery deadline"
+  ],
+  "Hạn giao là thứ Sáu. Hãy hoàn tất đánh giá nội bộ trước trưa thứ Năm.": [
+    "金曜が納期です。木曜の正午までに社内レビューを終えてください。",
+    "Delivery is due Friday. Finish the internal review by noon Thursday."
+  ],
+  "Hạn đánh giá nội bộ?": [
+    "社内レビューの期限は？",
+    "When is the internal review due?"
+  ],
+  "Trước trưa thứ Năm": [
+    "木曜の正午まで",
+    "By noon Thursday"
+  ],
+  "Chiều thứ Năm": [
+    "木曜の午後",
+    "Thursday afternoon"
+  ],
+  "Tiếp khách": [
+    "来客対応",
+    "Welcoming visitors"
+  ],
+  "Khi khách đến, trước tiên hãy mời khách vào phòng tiếp khách.": [
+    "お客様をまず応接室に案内してください。",
+    "First, show the visitor to the reception room."
+  ],
+  "Việc đầu tiên cần làm?": [
+    "最初に何をしますか？",
+    "What should you do first?"
+  ],
+  "Mời vào phòng tiếp khách": [
+    "応接室に案内する",
+    "Show them to the reception room"
+  ],
+  "Gọi giám đốc": [
+    "社長を呼ぶ",
+    "Call the director"
+  ],
+  "Gửi báo giá": [
+    "見積書を送る",
+    "Send a quote"
+  ],
+  "Báo lỗi": [
+    "障害報告",
+    "Incident report"
+  ],
+  "Đang điều tra nguyên nhân. Chúng tôi sẽ báo lại ngay khi có dự kiến khôi phục.": [
+    "原因を調査中です。復旧の見込みが立ち次第報告します。",
+    "We’re investigating the cause and will report as soon as we have a recovery estimate."
+  ],
+  "Khi nào báo lại?": [
+    "いつ報告しますか？",
+    "When will they report back?"
+  ],
+  "Khi dự kiến được thời gian khôi phục": [
+    "復旧の見通しが立ったとき",
+    "When recovery time can be estimated"
+  ],
+  "Khi ký hợp đồng": [
+    "契約時",
+    "When the contract is signed"
+  ],
+  "Sau cuộc họp": [
+    "会議後",
+    "After the meeting"
+  ],
+  "Không thể xác minh phiên đăng nhập.": [
+    "ログインを確認できません。",
+    "Could not verify your session."
+  ],
+  "Thử lại": [
+    "再試行",
+    "Try again"
+  ],
+  "romaji": [
+    "ローマ字",
+    "romaji"
+  ],
+  "Phân biệt は và が": [
+    "はとがの違い",
+    "Difference between は and が"
+  ],
+  "Cho ví dụ với に応じて": [
+    "に応じての例文",
+    "Examples with に応じて"
+  ],
+  "Tìm 認証, Redundancy, xác thực...": [
+    "認証や冗長化を検索…",
+    "Search for 認証, redundancy…"
+  ],
+  "Công việc": [
+    "仕事",
+    "Work"
+  ],
+  "Gốc ます của 行く": [
+    "行くのます形の語幹",
+    "Stem of 行きます"
+  ],
+  "Danh từ + です": [
+    "名詞 + です",
+    "Noun + です"
+  ],
+  "Gốc ます + ませんか": [
+    "ます形の語幹 + ませんか",
+    "ます stem + ませんか"
+  ],
+  "Gốc ます + たい": [
+    "ます形の語幹 + たい",
+    "ます stem + たい"
+  ],
+  "Gốc ます + ながら": [
+    "ます形の語幹 + ながら",
+    "ます stem + ながら"
+  ],
+  "V từ điển / ない + ようにしている": [
+    "辞書形・ない形 + ようにしている",
+    "Dictionary / ない form + ようにしている"
+  ],
+  "Nの / V thường + おかげで": [
+    "名詞の・動詞普通形 + おかげで",
+    "Nの / plain form + おかげで"
+  ],
+  "V thường + わけではない": [
+    "動詞普通形 + わけではない",
+    "Plain form + わけではない"
+  ],
+  "Gốc ない + ざるを得ない・する → せざるを得ない": [
+    "ない形から「ない」を取って + ざるを得ない・する → せざるを得ない",
+    "ない stem + ざるを得ない・する → せざるを得ない"
+  ],
+  "Danh từ hành động + いたします": [
+    "動作性名詞 + いたします",
+    "Verbal noun + いたします"
+  ],
+  "Kính ngữ của 言う": [
+    "言うの尊敬語",
+    "Honorific form of 言う"
+  ],
+  "Khiêm nhường ngữ của 見る": [
+    "見るの謙譲語",
+    "Humble form of 見る"
+  ],
+  "Thẻ từ": [
+    "単語カード",
+    "Flashcards"
+  ],
+  "Thuật ngữ IT": [
+    "IT用語",
+    "IT term"
+  ],
+  "Security": [
+    "セキュリティ",
+    "Security",
+    "Bảo mật"
+  ],
+  "Dev": [
+    "開発",
+    "Development",
+    "Phát triển"
+  ],
+  "Infra": [
+    "インフラ",
+    "Infrastructure",
+    "Hạ tầng"
+  ],
+  "QA": [
+    "品質保証",
+    "QA",
+    "Kiểm thử"
+  ],
+  "Thể て": [
+    "て形",
+    "Te-form"
+  ],
+  "Đăng nhập để luyện nói với Kaiwa 15m.": [
+    "Kaiwa 15mで会話を練習するには、ログインしてください。",
+    "Sign in to practise speaking with Kaiwa 15m."
+  ],
+  "Không tải được bài tập.": [
+    "練習問題を読み込めませんでした。",
+    "Could not load the exercise."
+  ],
+  "Chưa lưu được kết quả. Hãy chấm lại thẻ.": [
+    "保存できませんでした。もう一度評価してください。",
+    "Could not save. Please rate the card again."
+  ],
+  "Chưa đồng bộ được điểm.": [
+    "ポイントを同期できませんでした。",
+    "Could not sync your points."
+  ],
+  "Ẩn bản dịch": [
+    "訳を隠す",
+    "Hide translation"
+  ],
+  "Chưa lưu được thẻ.": [
+    "カードを保存できませんでした。",
+    "Could not save the card."
+  ],
+  "Từ mới · Lưu vào thẻ cá nhân": [
+    "新しい単語を自分のカードに保存",
+    "Save a new term to your cards"
+  ],
+  "Loại dự án": [
+    "プロジェクトの種類",
+    "Project type"
+  ],
+  "Easy": [
+    "初級",
+    "Easy",
+    "Dễ"
+  ],
+  "Medium": [
+    "中級",
+    "Medium",
+    "Vừa"
+  ],
+  "Hard": [
+    "上級",
+    "Hard",
+    "Khó"
+  ],
+  "SPEC-2026-AUTH (Hệ thống đăng nhập)": [
+    "SPEC-2026-AUTH（ログインシステム）",
+    "SPEC-2026-AUTH (Sign-in system)"
+  ],
+  "Đóng": [
+    "閉じる",
+    "Close"
+  ],
+  "Lưu vào thẻ cá nhân": [
+    "自分のカードに保存",
+    "Save to my cards"
+  ],
+  "Chưa lưu được kết quả.": [
+    "結果を保存できませんでした。",
+    "Could not save results."
+  ],
+  "Chọn nghĩa đúng": [
+    "正しい意味を選んでください",
+    "Choose the correct meaning"
+  ],
+  "Đời sống": [
+    "日常生活",
+    "Daily life"
+  ],
+  "Chỉ hiển thị từ có sẵn trên máy.": [
+    "端末にある単語だけを表示しています。",
+    "Only locally available terms are shown."
+  ],
+  "Tìm 認証, にんしょう, xác thực...": [
+    "認証、にんしょうなどで検索…",
+    "Search 認証, にんしょう, authentication…"
+  ],
+  "Tài liệu đặc tả (Spec)": [
+    "仕様を記した文書",
+    "Specification document",
+    "Tài liệu đặc tả"
+  ],
+  "Implement (Triển khai code)": [
+    "設計をコードにすること",
+    "Implementation",
+    "Lập trình theo thiết kế"
+  ],
+  "Kiểm thử (Test)": [
+    "動作の確認",
+    "Testing",
+    "Kiểm thử"
+  ],
+  "Lỗi phần mềm (Bug)": [
+    "プログラムの不具合",
+    "Software bug",
+    "Lỗi phần mềm"
+  ],
+  "Deadline (Hạn chót)": [
+    "納める期限",
+    "Delivery deadline",
+    "Hạn giao"
+  ],
+  "Thiết kế (Design)": [
+    "仕組みを決めること",
+    "Design",
+    "Thiết kế"
+  ],
+  "Phát triển (Development)": [
+    "製品を作ること",
+    "Development",
+    "Phát triển"
+  ],
+  "Bảo trì (Maintenance)": [
+    "システムの維持・修理",
+    "Maintenance",
+    "Bảo trì"
+  ],
+  "Vận hành (Operation)": [
+    "システムを動かすこと",
+    "Operations",
+    "Vận hành"
+  ],
+  "Báo giá, ước lượng": [
+    "費用や工数の予測",
+    "Estimate"
+  ],
+  "Tiến độ": [
+    "作業の進み具合",
+    "Progress"
+  ],
+  "Chỉnh sửa, fix bug": [
+    "誤りを直すこと",
+    "Correction",
+    "Sửa lỗi"
+  ],
+  "Migration (Chuyển đổi dữ liệu)": [
+    "別のシステムに移すこと",
+    "Data migration",
+    "Chuyển đổi dữ liệu"
+  ],
+  "Giao hàng, release": [
+    "成果物を届けること",
+    "Delivery",
+    "Bàn giao sản phẩm"
+  ],
+  "Ăn": [
+    "食事をする",
+    "Eat"
+  ],
+  "Uống": [
+    "飲み物を口にする",
+    "Drink"
+  ],
+  "Đi": [
+    "目的地に向かう",
+    "Go"
+  ],
+  "Đi đến": [
+    "こちらへ向かう",
+    "Come",
+    "Đến"
+  ],
+  "Nhìn, xem": [
+    "目で確かめる",
+    "See, watch"
+  ],
+  "Ngủ": [
+    "眠る",
+    "Sleep"
+  ],
+  "Thức dậy": [
+    "眠りから覚める",
+    "Wake up"
+  ],
+  "Nói chuyện": [
+    "会話をする",
+    "Talk"
+  ],
+  "Nghe, hỏi": [
+    "耳を傾ける・尋ねる",
+    "Listen, ask"
+  ],
+  "Viết": [
+    "文字を記す",
+    "Write"
+  ],
+  "Mua": [
+    "代金を払って手に入れる",
+    "Buy"
+  ],
+  "Dạy": [
+    "知識を伝える",
+    "Teach"
+  ],
+  "Đợi": [
+    "その時まで過ごす",
+    "Wait"
+  ],
+  "Đứng": [
+    "立ち上がる",
+    "Stand"
+  ],
+  "Ngồi": [
+    "腰を下ろす",
+    "Sit"
+  ],
+  "Vào": [
+    "中に移動する",
+    "Enter"
+  ],
+  "Ra": [
+    "外へ移動する",
+    "Leave"
+  ],
+  "Nghỉ ngơi": [
+    "休息する",
+    "Rest"
+  ],
+  "Làm việc": [
+    "仕事をする",
+    "Work"
+  ],
+  "Từ \"納期\" có nghĩa là gì?": [
+    "「納期」の意味は？",
+    "What does 納期 mean?"
+  ],
+  "Khi muốn nói \"Chỉnh sửa, fix bug\" dùng từ nào?": [
+    "不具合を直すことを表す言葉は？",
+    "Which word means “to correct a bug”?"
+  ],
+  "Từ nào mang nghĩa \"Làm việc\"?": [
+    "仕事をするという意味の言葉は？",
+    "Which word means “to work”?"
+  ],
+  "Từ nào mang nghĩa \"Định nghĩa yêu cầu\"?": [
+    "必要な機能や条件を定める工程は？",
+    "Which term means “requirements definition”?"
+  ],
+  "Từ \"バグ\" có nghĩa là gì?": [
+    "「バグ」の意味は？",
+    "What does バグ mean?"
+  ],
+  "Từ nào mang nghĩa \"Tài liệu đặc tả (Spec)\"?": [
+    "システムの仕様をまとめた文書は？",
+    "Which term means “specification document”?"
+  ],
+  "Từ nào mang nghĩa \"Nhìn, xem\"?": [
+    "目で確かめるという意味の言葉は？",
+    "Which word means “to look at”?"
+  ],
+  "Nghĩa của \"教える\" là gì?": [
+    "「教える」の意味は？",
+    "What does 教える mean?"
+  ],
+  "Nghĩa của \"食べる\" là gì?": [
+    "「食べる」の意味は？",
+    "What does 食べる mean?"
+  ],
+  "Nghĩa của \"行く\" là gì?": [
+    "「行く」の意味は？",
+    "What does 行く mean?"
+  ],
+  "Nộp phạt": [
+    "罰金を払う",
+    "Pay a fine"
+  ],
+  "Hạn chót": [
+    "締め切り",
+    "Deadline"
+  ],
+  "Thanh toán": [
+    "支払い",
+    "Payment"
+  ],
+  "Ký hợp đồng": [
+    "契約を結ぶ",
+    "Sign a contract"
+  ],
+  "Tính năng": [
+    "機能",
+    "Feature"
+  ],
+  "Lỗi phần mềm": [
+    "ソフトウェアの不具合",
+    "Software bug"
+  ],
+  "Cơ sở dữ liệu": [
+    "データベース",
+    "Database"
+  ],
+  "Chạy": [
+    "走る",
+    "Run"
+  ],
+  "Nhảy": [
+    "跳ぶ",
+    "Jump"
+  ],
+  "Chạm để lật thẻ": [
+    "タップしてめくる",
+    "Tap to flip"
+  ]
+}
