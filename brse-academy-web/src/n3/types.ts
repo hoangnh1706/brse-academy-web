@@ -56,3 +56,27 @@ export interface N3StudyBundle {
 }
 
 export type N3QuestionsBundle = Record<ExerciseCategoryKey, PracticeQuestion[]>;
+
+export type N3MondaiKey = "m1" | "m2" | "m3" | "m4" | "m5" | "m6" | "m7" | "m8";
+
+export interface N3ExamQuestion {
+  id: number;
+  mondai: N3MondaiKey;
+  prompt: string;
+  underlined?: string;
+  options: string[];
+  answer: number; // 1..4
+  starOrder?: number[];
+  vi: string;
+  explain: string;
+}
+
+export interface N3FullExam {
+  day: number;
+  title: string;
+  tongueTwister?: string;
+  passage?: string;
+  passageNotes?: string[];
+  passageVi?: string;
+  questions: N3ExamQuestion[];
+}

@@ -26,6 +26,7 @@ import {
 import { VocabTableStudy, VocabSourceKey } from "./VocabTableStudy";
 import { ExercisePractice, PracticeCatKey } from "./ExercisePractice";
 import { GrammarAndSynonyms } from "./GrammarAndSynonyms";
+import { FullExams20 } from "./FullExams20";
 
 interface PersistedProgress {
   masteredVocab: string[];
@@ -59,12 +60,21 @@ export function N3Hub() {
 
   // Selected leaf item inside each group
   const [vocabSource, setVocabSource] = useState<VocabSourceKey>("kanji282");
-  const [practiceCat, setPracticeCat] = useState<PracticeCatKey>("kanji");
+  const [practiceCat, setPracticeCat] = useState<PracticeCatKey | "exams20">("exams20");
   const [handbookSub, setHandbookSub] = useState<"grammar" | "synonyms">(
     "grammar"
   );
   // Signal children to return to lesson/set list when picking from tray
   const [navVersion, setNavVersion] = useState(0);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const tab = new URLSearchParams(window.location.search).get("tab");
+    if (tab === "exams20") {
+      setActiveGroup("practice");
+      setPracticeCat("exams20");
+    }
+  }, []);
 
   const navRef = useRef<HTMLDivElement>(null);
 
@@ -166,7 +176,8 @@ export function N3Hub() {
       return names[vocabSource];
     }
     if (activeGroup === "practice") {
-      const names: Record<PracticeCatKey, string> = {
+      const names: Record<PracticeCatKey | "exams20", string> = {
+        exams20: "20 Đề N3 (20日で合格)",
         kanji: "Đề Kanji (215 câu)",
         vocab: "Đề Từ vựng (240 câu)",
         synonym: "Đề Đồng nghĩa (150 câu)",
@@ -221,7 +232,7 @@ export function N3Hub() {
               <FileCheck2 size={16} />
               Luyện đề có chữa
               <span style={{ opacity: 0.75, fontSize: "0.8rem" }}>
-                ({progress.solvedQuestions.length}/{totalQuestions})
+                (20 đề + {totalQuestions})
               </span>
               <ChevronDown
                 size={15}
@@ -320,6 +331,12 @@ export function N3Hub() {
         {openTray === "practice" && (
           <div className="n3-tray" role="menu">
             {[
+              {
+                id: "exams20" as const,
+                icon: FileCheck2,
+                label: "20 Đề N3 (Mới)",
+                sub: "1.160 câu · 8 Mondai",
+              },
               {
                 id: "kanji" as PracticeCatKey,
                 icon: Languages,
@@ -478,6 +495,9 @@ export function N3Hub() {
           }
         />
       ) : activeGroup === "practice" ? (
+        practiceCat === "exams20" ? (
+          <FullExams20 key={`exams20-${navVersion}`} />
+        ) : (
         <ExercisePractice
           key={`${practiceCat}-${navVersion}`}
           activeCat={practiceCat}
@@ -503,6 +523,7 @@ export function N3Hub() {
             })
           }
         />
+        )
       ) : (
         <GrammarAndSynonyms
           subTab={handbookSub}
