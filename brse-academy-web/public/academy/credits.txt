@@ -1,0 +1,7 @@
+BrSEgo · Dữ liệu học
+Nét viết được trích thành danh sách đường SVG, chọn lọc theo cấp học từ KanjiVG © Ulrich Apel và cộng tác viên, CC BY-SA 3.0. Dữ liệu nét phái sinh giữ giấy phép CC BY-SA 3.0. https://kanjivg.tagaini.net/ • https://creativecommons.org/licenses/by-sa/3.0/ • kanjivg-license.txt
+Cách đọc, nghĩa tiếng Anh và cấp độ tham khảo được chọn từ David Gouveia, kanji-data (MIT, brse-kanji-license.txt), dựa trên KANJIDIC2 © EDRDG https://www.edrdg.org/edrdg/licence.html • https://github.com/davidluzgouveia/kanji-data
+Âm Việt và số bộ thủ trích từ Unicode Unihan kVietnamese, kRSUnicode. Unicode License v3 • brse-unicode.txt • https://www.unicode.org/ucd/
+Cấp JLPT là phân loại tham khảo. Âm Việt là cách đọc chữ, không phải bản dịch mọi từ ghép.
+
+OpenJLPT https://github.com/evanclan/OpenJLPT • vocab.json và grammar.json, trích xuất và đổi tên trường, giữ giấy phép CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ • JMdict và KANJIDIC2 (EDRDG), danh sách JLPT của Jonathan Waller, Tatoeba. Ghi công đầy đủ tại /academy/OpenJLPT-NOTICE.md.txt và /academy/OpenJLPT-LICENSE.txt.
